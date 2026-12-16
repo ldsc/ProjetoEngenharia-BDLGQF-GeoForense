@@ -1,89 +1,93 @@
-#+TITLE: ProjetoEngenharia-Titulo
-
-* Nome do Desafio Tecnológico
-** Coloque aqui o nome do desafio tecnológico
-** Coloque aqui link para documentos relacionados ao desafio tecnológico (links para detalhes do desafio)
+#+TITLE: GeoForense (BDLGQF)
 
 * Nome do Software (ou Biblioteca):
-- Coloque aqui o nome do simulador desenvolvido.
+
+- GeoForense (Forensic Petroleum Geochemistry)
+
+Nota: "BDLGQF" continua sendo o identificador técnico usado no
+repositório e no código-fonte, por continuidade.
 
 * Resumo e/ou informação extra:
--
+
+- Desenvolver um banco de dados dotado de interface gráfica, destinado ao
+  Laboratório de Geoquímica Forense do LENEP, para gerenciamento,
+  comparação, análise estatística, classificação e correlação de amostras
+  de óleo, incluindo perfil geoquímico (biomarcadores de FID e MS) e
+  visualização geográfica de origem.
 
 * Versão:
-- 1.0 (Versão atual finalizada utilizando a nova metodologia).
+
+- 1.0
 
 * Data:
-- 2025/1 - primeiro semestre.
+
+- 2027/1
 
 * Autor de Contato:
-- André Duarte Bueno <andreduartebueno@gmail.com>
-- Coloque aqui nome e contato do líder da equipe
+
+- Igor Benjamin de Souza - igorsouza@lenep.uenf.br
 
 * Lista dos Autores:
-- ...
-- André Duarte Bueno <andreduartebueno@gmail.com>
+
+- Igor Benjamin de Souza
+- Damaris Machado de Araujo
+- Leticia Gomes Campo Claro
+
+* Orientação:
+
+- Dr. Laércio Lopes Martins (Orientador)
+- Profª Drª Georgiana Feitosa da Cruz (Coorientadora)
+
+(Ambos chefes do Laboratório de Geoquímica Forense do LENEP.)
 
 * Áreas de pesquisa vinculadas:
-- Modelagem Matemática Computacional
-- ...Engenharia de Reservatório?
-- ...Geofísica?
-- ...Petrofísica?
-- ...Geologia e geoquímica?
 
-* Paradigmas:
-- POO - Programação Orientada a Objeto (códigos em C++)
-
-* Tipo de Interface:
-- Terminal e gráfica (gnuplot).
-- Qt? [opcional/Em desenvolvimento (v0.4)]
-
-* Plataformas Suportadas:
-- Windows e GNU/Linux e Mac OS X (não testada).
-
-* Linguagens Utilizadas:
-- C++.
-
-* Bibliotecas Utilizadas (dependências):
-- CGnuplot - https://github.com/ldsc/CGnuplot
-- QCustomPlot - https://www.qcustomplot.com/
-- ?
-
-* Softwares utilizados (dependências)
-- gnuplot http://www.gnuplot.info/
-
-* Tipo de Licença:
-- GPL
-
-* Documentação e Manuais (Metodologia de Engenharia)
-- **Manual do Usuário:** Instruções de instalação, interface e exemplos de uso. (Local: [[file:manual/ManualUsuario.pdf][manual/ManualUsuario.pdf]])
-- **Manual do Desenvolvedor:** Detalhes de códigos, ferramentas, bibliotecas e padrões utilizados. (Local: [[file:manual/ManualDesenvolvedor.pdf][manual/ManualDesenvolvedor.pdf]])
-- **Manual Técnico Científico:** Detalhes dos modelos de engenharia, matemática, física e modelos numéricos. (Local: [[file:manual/ManualTecnicoCientifico.pdf][manual/ManualTecnicoCientifico.pdf]])
-- A documentação de cada versão (v0.1, v0.2, etc.) pode ser encontrada em seus respectivos diretórios: [[file:ETAPA-4-Execucao-Detalhamento-Construcao-Versao-0.1][ETAPA-4-Execucao-Detalhamento-Construcao-Versao-0.1]], etc.
-
-* Vinculo com Projetos LDSC e Metodologia:
-- Trabalho da disciplina Projeto de Software Aplicado à Engenharia.
-- **Metodologia de Desenvolvimento:** A estrutura de diretórios deste projeto (Etapas 0 a 5) e a metodologia iterativa (v0.1, v0.2, v0.3, etc.) seguem o modelo LDSC.
-- Uma lista de outros projetos desenvolvidos no LDSC é disponibilizado [[https://github.com/ldsc/LDSC-ProjetoEngenharia-0-Metodologia-Instrucoes-Etapas][aqui]].
-
-* Novas Versões e Contribuições
-- O desenvolvimento do projeto é feito em iterações incrementais (vX.X). O código de cada versão está disponível no diretório [[file:src/vX.X][src/vX.X]].
-- Se este projeto tem como número de versão 1.0 a nova versão deverá ser 2.0 e assim sucessivamente.
-- Na descrição do projeto informe que trata-se de uma nova versão, que tem como base a versão anterior e **DESTAQUE COM CLAREZA E OBJETIVIDADE QUAIS AS NOVIDADES DA NOVA VERSÃO**.
-- Os nomes dos autores originais deve ser preservada na nova versão.
-- Entre em contato com o Prof. André Duarte Bueno <bueno@lenep.uenf.br> para que o mesmo gere um novo projeto no GitHub do LDSC para que você (e sua equipe) possam trabalhar na nova versão.
-
-* Links:
-- [[https://sites.google.com/view/professorandreduartebueno/][Site do Professor André Duarte Bueno]].
-- [[https://github.com/ldsc][Site do LDSC no github]].
-- [[https://uenf.br/cct/lenep][Site do LENEP]].
-
-* Todo
-** As atividades a serem desenvolvidas devem ser anotadas e monitoradas no arquivo [[file:CHECKLIST.org][CHECKLIST.org]].
+- Geoquímica Forense
+- Engenharia de Petróleo
+- Banco de Dados
 
 * Vinculo com:
-- Em alguns casos a versão 1 foi desenvolvida utilizando a metodologia antiga. Nestes casos é necessário copiar os dados da nova versão para a versão antiga. De forma que as próximas versões devem usar a metodologia descrita [[https://github.com/ldsc/LDSC-ProjetoEngenharia-0-Metodologia-Instrucoes-Etapas][aqui]].
-  Havendo dúvidas consulte o professor.
-- [[https://sites.google.com/view/professorandreduartebueno/ensino/projeto-de-software-aplicado][Trabalho da disciplina Projeto de Software Aplicado à Engenharia]].
-- Uma lista de outros projetos desenvolvidos no LDSC é disponibilizado
-  [[https://github.com/ldsc/LDSC-ProjetoEngenharia-0-Metodologia-Instrucoes-Etapas][aqui]].
+
+- Trabalho da disciplina de Programação Prática — LENEP/UENF (Prof. André
+  Duarte Bueno)
+
+* Paradigmas:
+
+- POO — Programação Orientada a Objeto (C++)
+
+* Tipo de Interface:
+
+- Gráfica (Qt Widgets)
+
+* Plataformas Suportadas:
+
+- GNU/Linux e Windows (build nativo via GitHub Actions em ambos)
+
+* Linguagens Utilizadas:
+
+- C++17
+
+* Bibliotecas Utilizadas (dependências):
+
+- Qt6 (Widgets, Sql, PrintSupport, Svg, Charts; opcionalmente WebEngineWidgets e Network para o mapa online)
+- SQLite (via QtSql/QSQLITE — embutido, sem instalação separada)
+- Eigen3 (somente cabeçalhos, usado na análise multivariada)
+
+* Softwares utilizados (dependências)
+
+- CMake (>= 3.16)
+- Compilador com suporte a C++17 (GCC/Clang no Linux, MSVC no Windows)
+
+* Tipo de Licença:
+
+- GNU GPL v3 — veja o arquivo LICENSE. O programa usa o Qt Charts (GPL v3);
+  as licenças dos componentes de terceiros estão em licenses/AVISOS-DE-TERCEIROS.md.
+
+* Links:
+
+- Manual do Desenvolvedor: ~4-Execucao-Detalhamento-Construcao-Versao-1/doc/ManualDoDesenvolvedor/DocumentoMestre-GeoForense.pdf~
+- Manual do Usuário: ~4-Execucao-Detalhamento-Construcao-Versao-1/doc/ManualDoUsuario/ManualDoUsuario-GeoForense.pdf~
+- Mapa dos capítulos do modelo: ~4-Execucao-Detalhamento-Construcao-Versao-1/doc/MAPA-DOS-CAPITULOS.md~
+- Histórico de versões: ~CHANGELOG.md~
+- Roteiro de construção: ~6-Gestao/BDLGQF_Planejamento.md~
+- Diagramas UML (fonte + imagem): ~4-Execucao-Detalhamento-Construcao-Versao-1/uml/~

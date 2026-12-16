@@ -67,8 +67,9 @@ repositório e no código-fonte, por continuidade.
 
 # Bibliotecas Utilizadas (dependências):
 
-- Qt6 (Core, Widgets, Sql; opcionalmente WebEngineWidgets para o mapa online)
+- Qt6 (Widgets, Sql, PrintSupport, Svg, Charts; opcionalmente WebEngineWidgets e Network para o mapa online)
 - SQLite (via QtSql/QSQLITE — embutido, sem instalação separada)
+- Eigen3 (somente cabeçalhos, usado na análise multivariada)
 
 # Softwares utilizados (dependências)
 
@@ -77,11 +78,14 @@ repositório e no código-fonte, por continuidade.
 
 # Tipo de Licença:
 
-- Este projeto está licenciado sob a licença MIT — veja o arquivo LICENSE
-  para o texto completo.
+- GNU GPL v3 — veja o arquivo LICENSE. O programa usa o Qt Charts (GPL v3);
+  as licenças dos componentes de terceiros estão em licenses/AVISOS-DE-TERCEIROS.md.
 
 # Links:
 
-- Documentação completa: `4-Execucao-Detalhamento-Construcao-Versao-1/doc/ManualDoDesenvolvedor/BDLGQF_Monografia.docx`
+- Manual do Desenvolvedor: `4-Execucao-Detalhamento-Construcao-Versao-1/doc/ManualDoDesenvolvedor/DocumentoMestre-GeoForense.pdf`
+- Manual do Usuário: `4-Execucao-Detalhamento-Construcao-Versao-1/doc/ManualDoUsuario/ManualDoUsuario-GeoForense.pdf`
+- Mapa dos capítulos do modelo: `4-Execucao-Detalhamento-Construcao-Versao-1/doc/MAPA-DOS-CAPITULOS.md`
+- Histórico de versões: `CHANGELOG.md`
 - Roteiro de construção: `6-Gestao/BDLGQF_Planejamento.md`
 - Diagramas UML (fonte + imagem): `4-Execucao-Detalhamento-Construcao-Versao-1/uml/`
