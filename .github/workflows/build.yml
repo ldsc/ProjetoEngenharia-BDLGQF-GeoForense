@@ -160,14 +160,17 @@ jobs:
       # .deb nao puxa nenhum pacote Qt6 do sistema, que todo .so/plugin do
       # pacote resolve via ldd, e que o binario abre de verdade com xvfb.
       # O Docker Hub limita downloads anonimos por IP e os runners compartilham
-      # IPs: tenta puxar a imagem varias vezes, com espera crescente, antes de
-      # rodar o teste (sem isso o job falhava com "toomanyrequests").
-      - name: Pull ubuntu:24.04 (com novas tentativas)
+      # IPs (o job falhava com "toomanyrequests"). A mesma imagem oficial do
+      # Ubuntu e puxada primeiro dos espelhos publicos da AWS e do Google e,
+      # so se ambos falharem, do Docker Hub; o teste abaixo continua usando
+      # a tag ubuntu:24.04.
+      - name: Pull ubuntu:24.04 (espelhos, depois Docker Hub)
         run: |
-          for i in 1 2 3 4 5 6; do
-            docker pull ubuntu:24.04 && exit 0
-            echo "tentativa $i falhou; aguardando $((i * 30))s"
-            sleep $((i * 30))
+          for img in public.ecr.aws/docker/library/ubuntu:24.04 mirror.gcr.io/library/ubuntu:24.04 ubuntu:24.04; do
+            if docker pull "$img"; then
+              docker tag "$img" ubuntu:24.04
+              exit 0
+            fi
           done
           exit 1
 
