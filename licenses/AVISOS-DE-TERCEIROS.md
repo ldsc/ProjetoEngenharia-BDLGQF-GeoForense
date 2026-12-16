@@ -1,6 +1,6 @@
 # Licenças de terceiros
 
-O código-fonte do GeoForense é distribuído sob a licença MIT (arquivo LICENSE). Os pacotes de instalação incluem componentes de terceiros, cada um sob a sua própria licença.
+O código-fonte do GeoForense é distribuído sob a licença GNU GPL v3 (arquivo LICENSE), a mesma exigida pelo Qt Charts. Os pacotes de instalação incluem componentes de terceiros, cada um sob a sua própria licença.
 
 | Componente | Uso | Licença |
 |---|---|---|

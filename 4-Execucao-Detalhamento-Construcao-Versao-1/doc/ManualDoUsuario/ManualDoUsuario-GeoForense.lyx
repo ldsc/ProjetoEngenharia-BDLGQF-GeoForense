@@ -1861,7 +1861,7 @@ Avisos de licenças de terceiros
 \end_layout
 
 \begin_layout Standard
-O código do GeoForense é distribuído sob a licença MIT, e os pacotes de instalação levam componentes de terceiros, cada um com a sua licença. O menu "Ajuda > Licenças de terceiros..." lista esses componentes e resume os dados que o programa grava e a rede que ele usa; os textos completos acompanham a instalação, na pasta licenses. Como o programa usa o Qt Charts (GPL v3), o executável distribuído como um todo fica sujeito aos termos da GPL v3.
+O código do GeoForense é distribuído sob a licença GNU GPL v3, e os pacotes de instalação levam componentes de terceiros, cada um com a sua licença. O menu "Ajuda > Licenças de terceiros..." lista esses componentes e resume os dados que o programa grava e a rede que ele usa; os textos completos acompanham a instalação, na pasta licenses. Como o programa usa o Qt Charts (GPL v3), o executável distribuído como um todo fica sujeito aos termos da GPL v3.
 \end_layout
 
 \begin_layout Standard
