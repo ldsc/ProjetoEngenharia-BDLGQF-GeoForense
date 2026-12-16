@@ -159,6 +159,18 @@ jobs:
       # anterior: confirma no log de verdade (nao no codigo de saida) que o
       # .deb nao puxa nenhum pacote Qt6 do sistema, que todo .so/plugin do
       # pacote resolve via ldd, e que o binario abre de verdade com xvfb.
+      # O Docker Hub limita downloads anonimos por IP e os runners compartilham
+      # IPs: tenta puxar a imagem varias vezes, com espera crescente, antes de
+      # rodar o teste (sem isso o job falhava com "toomanyrequests").
+      - name: Pull ubuntu:24.04 (com novas tentativas)
+        run: |
+          for i in 1 2 3 4 5 6; do
+            docker pull ubuntu:24.04 && exit 0
+            echo "tentativa $i falhou; aguardando $((i * 30))s"
+            sleep $((i * 30))
+          done
+          exit 1
+
       - name: Test .deb in a clean Ubuntu 24.04 container
         run: |
           docker run --rm -v "$PWD:/pkg" ubuntu:24.04 bash -c '
