@@ -326,6 +326,10 @@ O pacote Interface nunca acessa DatabaseManager ou SQL diretamente — toda comu
 \end_layout
 
 \begin_layout Standard
+Desde dezembro de 2026 a janela principal é montada em arquivos separados: MainWindowChrome.cpp cria o painel de modos (uma lista numerada e agrupada que comanda o QTabWidget, cuja barra de abas fica escondida), a barra de ferramentas e a barra de status; MainWindowTools.cpp trata "Sugerir tipos" e MainWindowTypeReview.cpp trata "Revisar tipos", ambos chamando backupDatabase() antes de gravar. A Biblioteca usa uma tabela ordenável com painel de ficha (o antigo OilCardWidget foi removido), e a aba Cromatogramas ganhou os modos sobreposição e cascata, desenhados por ChromatogramGridRenderer com a paleta de Okabe-Ito.
+\end_layout
+
+\begin_layout Standard
 \begin_inset ERT
 status open
 

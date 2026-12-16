@@ -191,7 +191,7 @@ atributo formation: formação geológica de origem da amostra.
 \end_layout
 
 \begin_layout Itemize
-atributo type: tipo da amostra — um dos valores de validTypes(): "Natural", "Derramado", "Combustível", "Rocha geradora" ou "Outro" (os três últimos desde o schema v5, para as amostras da importação em lote de cromatogramas: extrato de rocha geradora, combustível/derivado e demais).
+atributo type: tipo da amostra — um dos valores de validTypes(): "Óleo cru", "Derramado", "Combustível", "Rocha geradora", "Desemulsificante" ou "Outro" (Combustível, Rocha geradora e Outro desde o schema v5, para as amostras da importação em lote de cromatogramas; no schema v6, "Natural" passou a "Óleo cru" e entrou "Desemulsificante").
 \end_layout
 
 \begin_layout Itemize
@@ -443,7 +443,7 @@ atributo lastError: armazena a última mensagem de erro ocorrida em uma operaç�
 \end_layout
 
 \begin_layout Itemize
-atributo kCurrentSchemaVersion (constante estática): versão atual do schema do banco, guardada no arquivo via PRAGMA user_version — 1 é a baseline (schema já existente antes desta convenção); 2 acrescenta o índice UNIQUE (oil_id, formula) em oil_ratios; 3 acrescenta o índice em compound_measurements (oil_id); 4 acrescenta a restrição CHECK de domínio em oils.type e oils.status; 5 amplia esse domínio com os tipos Combustível, Rocha geradora e Outro e acrescenta as tabelas da importação de cromatogramas, dos grupos de amostras e das fotos (chromatogram_runs, sample_groups, sample_group_members e oil_photos).
+atributo kCurrentSchemaVersion (constante estática): versão atual do schema do banco, guardada no arquivo via PRAGMA user_version — 1 é a baseline (schema já existente antes desta convenção); 2 acrescenta o índice UNIQUE (oil_id, formula) em oil_ratios; 3 acrescenta o índice em compound_measurements (oil_id); 4 acrescenta a restrição CHECK de domínio em oils.type e oils.status; 5 amplia esse domínio com os tipos Combustível, Rocha geradora e Outro e acrescenta as tabelas da importação de cromatogramas, dos grupos de amostras e das fotos (chromatogram_runs, sample_groups, sample_group_members e oil_photos); 6 renomeia o tipo Natural para Óleo cru e acrescenta Desemulsificante ao domínio de oils.type.
 \end_layout
 
 \begin_layout Itemize
@@ -496,6 +496,10 @@ método migrateV3ToV4(database, stepError): passo de migração da versão 3 par
 
 \begin_layout Itemize
 passo de migração da versão 4 para a 5: reaproveita migrateV3ToV4(), já que oilsTableSql() lê o domínio atual de Oil::validTypes() e só o CHECK de type muda; as tabelas novas da versão 5 são criadas por createLabTables().
+\end_layout
+
+\begin_layout Itemize
+passo de migração da versão 5 para a 6: reconstrói a tabela oils trocando o valor de tipo Natural por Óleo cru nas linhas existentes; os passos 3 para 4 e 4 para 5 e a mesclagem de bancos antigos aplicam a mesma troca de nome. Antes de qualquer passo de migração, o banco é copiado por backupDatabase().
 \end_layout
 
 \begin_layout Itemize
@@ -1135,7 +1139,7 @@ métodos isBlank()/isFullScan()/isRepetition(): identificam brancos e solvente, 
 \end_layout
 
 \begin_layout Itemize
-método suggestedType(código): tipo sugerido para uma amostra nova (óleo de referência: Natural; resíduo de praia: Derramado; senão Outro), que o usuário corrige na Biblioteca.
+método suggestedType(código): tipo sugerido para uma amostra nova (código CO…: Óleo cru; código B ou T seguido de número: Derramado; senão Outro), que o usuário corrige na Biblioteca.
 \end_layout
 
 \begin_layout Itemize
@@ -1340,6 +1344,34 @@ método search(oilId, referências, mínimoDeRazões): ordena as amostras mais p
 
 \begin_layout Itemize
 método similarityRatios() (estático): lista das razões usadas na comparação de similaridade.
+\end_layout
+
+\begin_layout Itemize
+método searchMany(oilIds, mínimoDeRazões = 8, manter = 5): faz a busca para várias amostras de uma vez, montando a padronização das razões uma única vez para o lote; usado pela importação para comparar cada amostra nova com o banco.
+\end_layout
+
+\begin_layout Itemize
+método neighborType(resultado) (estático): tipo em que as mais parecidas concordam — até 3 vizinhos com r de pelo menos 0,80, ignorando os de tipo vazio ou Outro, e só se pelo menos 2 e a maioria deles têm o mesmo tipo; devolve vazio caso contrário. Alimenta \"Sugerir tipos\" e \"Revisar tipos\".
+\end_layout
+
+\begin_layout Itemize
+método describeBatch(oilIds, tiposDosVizinhos): linhas de texto do relatório da importação, com as 3 amostras mais parecidas de cada amostra nova (tipo e r de Pearson) e a origem compatível; é só indicação e não altera tipo nem bacia.
+\end_layout
+
+\begin_layout Standard
+Classe OilOriginClassifier: representa o classificador do tipo de material (Óleo cru, Derramado, Combustível, Desemulsificante, Rocha geradora ou Indeterminado) a partir das razões e dos compostos já integrados, pelos critérios do artigo do MPB (Ant/(Ant+P), 2-MA/ΣMP, perfil de n-alcanos, Pr/nC17 e RES/UCM do GC-FID).
+\end_layout
+
+\begin_layout Itemize
+método classify(razões, compostos) (estático): devolve uma Suggestion com o tipo (Kind) e a lista de motivos; sem dados de GC-FID integrados, o resultado é Indeterminado.
+\end_layout
+
+\begin_layout Itemize
+Suggestion::oilType() e label(): o valor de tipo gravável no banco e o rótulo mostrado na aba Classificação.
+\end_layout
+
+\begin_layout Standard
+Função backupDatabase(database, motivo) (cabeçalho data/DatabaseBackup.h): grava, antes de operações que alteram muitos dados (migração, mesclagem e tipos em massa), uma cópia do banco na pasta backups ao lado do arquivo .db, com o nome nome.backup-AAAAMMDD-HHMMSS-mmm-motivo.db, e mantém só as kBackupsKept (5) cópias mais recentes. Usa VACUUM INTO, precisa ser chamada fora de transação e conta banco em memória como sucesso; backupFailureMessage() devolve o aviso mostrado quando a cópia falha, caso em que a operação não é executada.
 \end_layout
 
 \begin_layout Standard

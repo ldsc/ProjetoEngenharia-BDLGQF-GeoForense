@@ -233,7 +233,7 @@ squaredDiffSum += diff * diff;
 \end_layout
 
 \begin_layout Standard
-// Desvio padrão populacional (divide por N, não N-1) - convencoes do projeto
+// Desvio padrão populacional (divide por N, não N-1) - CONVENCOES.md
 \end_layout
 
 \begin_layout Standard
@@ -354,6 +354,10 @@ CI — Qt/MSVC no runner Windows
 
 \begin_layout Standard
 Não é um programa de teste local, mas o mesmo espírito: validação contra o ambiente real (o runner windows-latest do GitHub Actions), não uma suposição de que "deve funcionar". O job build-windows falhou duas vezes em sessões diferentes, com erros só visíveis no log de CI de verdade.
+\end_layout
+
+\begin_layout Standard
+Em dezembro de 2026, ao publicar o código num repositório de nome longo, o job falhou de novo por causa do tamanho do caminho no runner: primeiro o checkout (caminho acima de 260 caracteres) e depois o compilador MSVC, que não conseguiu abrir o banco de símbolos no diretório de build. A correção foi habilitar core.longpaths no Git antes do checkout e rodar os passos de compilação por uma junção curta (C:\w) para o diretório de trabalho.
 \end_layout
 
 \begin_layout Standard
@@ -642,6 +646,14 @@ SingleCacheReload: uma única releitura completa do banco por cadastro, edição
 
 \begin_layout Itemize
 ClassificationWidget: a aba Classificação reorganizada mantém as regras: a sugestão pelo grau API nunca é aplicada sozinha, e salvar grava categoria e notas.
+\end_layout
+
+\begin_layout Itemize
+Cópia de segurança (dentro de UserWorkflows): backupDatabase() grava uma cópia legível do banco e, depois de várias chamadas, restam no máximo kBackupsKept arquivos na pasta backups.
+\end_layout
+
+\begin_layout Standard
+Desde dezembro de 2026 o ctest também roda na CI, no job build-linux, a cada push; uma falha de teste reprova esse job.
 \end_layout
 
 \begin_layout Standard

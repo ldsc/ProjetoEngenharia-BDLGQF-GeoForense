@@ -117,7 +117,7 @@ Deseja-se desenvolver um projeto de engenharia com interface gráfica (Qt Widget
 \end_layout
 
 \begin_layout Standard
-Para isso, o usuário terá acesso a uma janela principal organizada em abas: Dashboard, Biblioteca, Comparar, Estatísticas, Classificação, Relatórios, Perfil Geoquímico, Mapa, Análise Multivariada, Gráficos e Cromatogramas, além de diálogos específicos para cadastro/edição de amostras, gerenciamento de bancos/perfis, mesclagem de banco externo, importação de cromatogramas, grupos de amostras e busca de similaridade e origem.
+Para isso, o usuário terá acesso a uma janela principal organizada em modos, escolhidos num painel numerado à direita (atalhos Ctrl+1 a Ctrl+9 e Ctrl+0), com barra de ferramentas e barra de status: Dashboard, Biblioteca, Perfil Geoquímico, Cromatogramas, Comparar, Estatísticas, Classificação, Análise Multivariada, Mapa, Gráficos e Relatórios, além de diálogos específicos para cadastro/edição de amostras, gerenciamento de bancos/perfis, mesclagem de banco externo, importação de cromatogramas, grupos de amostras e busca de similaridade e origem.
 \end_layout
 
 \begin_layout Standard

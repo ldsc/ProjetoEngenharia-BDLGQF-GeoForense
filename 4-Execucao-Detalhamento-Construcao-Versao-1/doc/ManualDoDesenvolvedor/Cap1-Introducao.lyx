@@ -121,7 +121,7 @@ Bancos de dados são gerenciadores de grandes grupos de informações. Esse gere
 \end_layout
 
 \begin_layout Standard
-Amostras de óleo são caracterizadas por um conjunto de propriedades geológicas e físico-químicas que variam significativamente entre si — país de origem, bacia sedimentar, formação geológica, tipo (natural, derramado, combustível, extrato de rocha geradora ou outro), estado de conservação (fresco ou biodegradado), ano de descoberta, profundidade de ocorrência e grau API, entre outras. No contexto do Laboratório de Geoquímica Forense do LENEP, essas amostras são utilizadas por diversos pesquisadores e alunos — inclusive de outras instituições —, o que exige não apenas o armazenamento estruturado desses dados, mas também mecanismos simples de compartilhamento do banco de dados entre diferentes usuários e laboratórios.
+Amostras de óleo são caracterizadas por um conjunto de propriedades geológicas e físico-químicas que variam significativamente entre si — país de origem, bacia sedimentar, formação geológica, tipo (óleo cru, derramado, combustível, extrato de rocha geradora, desemulsificante ou outro), estado de conservação (fresco ou biodegradado), ano de descoberta, profundidade de ocorrência e grau API, entre outras. No contexto do Laboratório de Geoquímica Forense do LENEP, essas amostras são utilizadas por diversos pesquisadores e alunos — inclusive de outras instituições —, o que exige não apenas o armazenamento estruturado desses dados, mas também mecanismos simples de compartilhamento do banco de dados entre diferentes usuários e laboratórios.
 \end_layout
 
 \begin_layout Section
