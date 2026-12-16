@@ -113,7 +113,59 @@ Manual do Usuário
 \end_layout
 
 \begin_layout Standard
-Este manual apresenta o GeoForense para quem usa o programa no laboratório, com capturas de tela do programa em execução, na ordem em que as telas aparecem. As capturas foram feitas com um banco de demonstração: as amostras do artigo do MPB, importadas da pasta de cromatogramas do laboratório, e os 53 óleos de referência das folhas da GeoMark do Biomarker Guide (Peters et al., 2005). Na época das capturas os óleos de referência ainda não traziam coordenadas; para ilustrar o mapa, eles receberam coordenadas aproximadas das suas bacias.
+Este manual apresenta o GeoForense para quem usa o programa no laboratório, com capturas de tela do programa em execução, na ordem em que as telas aparecem. As capturas mostram a versão 1.0 (dezembro de 2026) e foram feitas com um banco de demonstração: as amostras do artigo do MPB, importadas da pasta de cromatogramas do laboratório, e os óleos de referência do Biomarker Guide (Peters et al., 2005), que já vêm com o programa. Os nomes e valores das figuras são só de ilustração.
+\end_layout
+
+\begin_layout Section
+Instalação
+\end_layout
+
+\begin_layout Standard
+Os instaladores da versão atual ficam na página de Releases do repositório do programa no GitHub do laboratório (ldsc), em "Assets": um instalador para Windows e dois pacotes para Linux. Baixe só o que corresponde ao seu computador; todos já trazem o Qt e o que o programa precisa para rodar, sem instalar mais nada à parte.
+\end_layout
+
+\begin_layout Subsection
+Windows
+\end_layout
+
+\begin_layout Itemize
+Baixe o arquivo GeoForense-Setup-<versão>.exe e dê duplo clique. O Windows pode avisar que o editor é desconhecido (o instalador não é assinado digitalmente): escolha "Mais informações" e "Executar assim mesmo".
+\end_layout
+
+\begin_layout Itemize
+O assistente instala em "Arquivos de Programas\GeoForense", cria o atalho no menu Iniciar e, se marcado, na área de trabalho, e instala sozinho o Visual C++ Redistributable, que o programa exige. Ao terminar, marque "Executar GeoForense".
+\end_layout
+
+\begin_layout Itemize
+Para remover, use "Desinstalar GeoForense" no menu Iniciar ou "Aplicativos instalados" do Windows. O banco de dados fica fora da pasta do programa e não é apagado.
+\end_layout
+
+\begin_layout Subsection
+Linux: pacote .deb (Ubuntu, Debian e derivados)
+\end_layout
+
+\begin_layout Itemize
+Baixe geoforense-<versão>-amd64.deb e instale pelo terminal, na pasta do arquivo: sudo apt install ./geoforense-<versão>-amd64.deb
+\end_layout
+
+\begin_layout Itemize
+O programa fica em /opt/geoforense, aparece no menu de aplicativos como GeoForense e abre também pelo comando geoforense. Para remover: sudo apt remove geoforense.
+\end_layout
+
+\begin_layout Subsection
+Linux: AppImage (qualquer distribuição)
+\end_layout
+
+\begin_layout Itemize
+Baixe GeoForense-<versão>-x86_64.AppImage, torne-o executável (chmod +x GeoForense-*.AppImage, ou "Propriedades > Permitir execução" no gerenciador de arquivos) e dê duplo clique. Não instala nada: o arquivo é o programa e pode ficar em qualquer pasta.
+\end_layout
+
+\begin_layout Itemize
+Se o AppImage não abrir, instale a biblioteca FUSE (sudo apt install libfuse2) ou rode-o com a opção --appimage-extract-and-run.
+\end_layout
+
+\begin_layout Standard
+Os pacotes são gerados automaticamente a cada versão e testados num Ubuntu limpo. Se a instalação falhar, anote a mensagem de erro e o sistema operacional e fale com o Laboratório de Geoquímica Forense do LENEP/UENF.
 \end_layout
 
 \begin_layout Section
@@ -259,6 +311,30 @@ Tela de boas-vindas
 
 \begin_layout Itemize
 "Começar": fecha a tela e abre a janela principal.
+\end_layout
+
+\begin_layout Section
+A janela principal
+\end_layout
+
+\begin_layout Standard
+A janela principal tem quatro partes, visíveis na Figura da seção Dashboard (adiante):
+\end_layout
+
+\begin_layout Itemize
+Painel "Modos", à direita: lista numerada das telas do programa, em quatro grupos: Visão geral (Dashboard), Dados (Biblioteca, Perfil Geoquímico, Cromatogramas), Análise (Comparar, Estatísticas, Classificação, Análise Multivariada) e Resultados (Mapa, Gráficos, Relatórios). Clique num modo para abri-lo.
+\end_layout
+
+\begin_layout Itemize
+Atalhos de teclado: Ctrl+1 a Ctrl+9 abrem os nove primeiros modos e Ctrl+0 o décimo, na ordem numerada do painel.
+\end_layout
+
+\begin_layout Itemize
+Barra de ferramentas, no alto: Novo banco, Abrir banco, Mesclar, Importar cromatogramas, Buscar origem e Sugerir tipos, os mesmos comandos dos menus.
+\end_layout
+
+\begin_layout Itemize
+Barra de status, embaixo: o banco aberto e quantas amostras ele tem.
 \end_layout
 
 \begin_layout Section
@@ -461,7 +537,7 @@ Marque as amostras desejadas ("Selecionar todos" e "Limpar seleção" ajudam) e 
 \end_layout
 
 \begin_layout Itemize
-Cada amostra vem com compostos, razões, classificação, injeções e fotos. Uma amostra cujo nome já existe no banco aberto entra renomeada, e o programa informa quais foram renomeadas.
+Cada amostra vem com compostos, razões, classificação, injeções e fotos. Uma amostra cujo nome já existe no banco aberto entra renomeada, e o programa informa quais foram renomeadas. Antes de mesclar, o programa guarda uma cópia de segurança do banco aberto (ver a Seção "Cópias de segurança automáticas").
 \end_layout
 
 \begin_layout Subsection
@@ -515,6 +591,14 @@ nolink "false"
 
 \end_inset
 .
+\end_layout
+
+\begin_layout Itemize
+"Sugerir tipo das amostras \"Outro\"...": propõe um tipo para as amostras que ainda estão como "Outro" (ver a Seção "Ferramentas: sugerir e revisar tipos"). Mostra quantas vão mudar e só grava depois da confirmação.
+\end_layout
+
+\begin_layout Itemize
+"Revisar tipos que discordam das amostras parecidas...": lista as amostras cujo tipo difere do das mais parecidas do banco, para você decidir uma a uma.
 \end_layout
 
 \begin_layout Subsection
@@ -572,12 +656,53 @@ Menu Configurações
 "Ajuda > Sobre o GeoForense...": versão, equipe e créditos.
 \end_layout
 
+\begin_layout Itemize
+"Ajuda > Licenças de terceiros...": as licenças dos componentes usados pelo programa (Qt, Qt Charts, Qt WebEngine, SQLite, Eigen, Leaflet e OpenStreetMap), com o aviso de que o Qt Charts é GPL v3, e um resumo dos dados que o programa grava e da rede que ele usa (Figura da licença, no fim do manual).
+\end_layout
+
+\begin_layout Itemize
+"Ajuda > Sobre o Qt...": a janela padrão do Qt, com a versão e a licença da biblioteca.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+placement H
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Graphics
+	filename imagens/menu_ajuda.png
+	width 35text%
+
+\end_inset
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Menu Ajuda
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+\end_layout
+
 \begin_layout Section
 Dashboard
 \end_layout
 
 \begin_layout Standard
-Primeira aba da janela principal: um resumo do banco aberto. Ela se atualiza sozinha sempre que uma amostra é cadastrada, editada ou excluída em qualquer aba, e quando o banco é trocado ou mesclado.
+Primeiro modo da janela principal: um resumo do banco aberto. Ela se atualiza sozinha sempre que uma amostra é cadastrada, editada ou excluída em qualquer aba, e quando o banco é trocado ou mesclado. Quando não cabe na janela, a tela rola.
 \end_layout
 
 \begin_layout Standard
@@ -616,7 +741,7 @@ Dashboard
 \end_layout
 
 \begin_layout Itemize
-Cards de resumo: total de óleos, frescos e biodegradados, bacias catalogadas e formações identificadas; gráficos da distribuição por bacia (as menos frequentes somadas em "Outras") e por tipo.
+Cards de resumo: total de óleos, frescos e biodegradados, bacias catalogadas e formações identificadas; gráficos da distribuição por bacia (as menos frequentes somadas em "Outras") e por tipo. As amostras sem bacia informada ficam fora do gráfico, e uma nota abaixo do título diz quantas são.
 \end_layout
 
 \begin_layout Itemize
@@ -624,7 +749,7 @@ Cards de resumo: total de óleos, frescos e biodegradados, bacias catalogadas e 
 \end_layout
 
 \begin_layout Itemize
-Alertas: o que pede conferência na aba Cromatogramas, como deriva de linha de base alta, pico trocado na integração, perfil de óleo refinado ou amostra com FID e sem GC-MS.
+Alertas: tabela com amostra, categoria e um detalhe curto do que pede conferência na aba Cromatogramas, como deriva de linha de base alta, colisão de picos, perfil de óleo refinado ou amostra com FID e sem GC-MS. O filtro acima da tabela mostra só uma categoria. "Realinhado" é só informativo (o tempo de retenção foi corrigido pela série de n-alcanos) e não conta no cartão "Alertas de qualidade".
 \end_layout
 
 \begin_layout Section
@@ -632,7 +757,7 @@ Biblioteca de Amostras
 \end_layout
 
 \begin_layout Standard
-Lista as amostras cadastradas em cards, com busca e filtros. É também onde se cadastra, edita e exclui amostras.
+Lista as amostras cadastradas numa tabela ordenável, com busca e filtros, e um painel de ficha ao lado. É também onde se cadastra, edita e exclui amostras.
 \end_layout
 
 \begin_layout Standard
@@ -671,11 +796,11 @@ Biblioteca de Amostras
 \end_layout
 
 \begin_layout Itemize
-Busca livre (nome, país, bacia ou formação) e filtros por tipo, status, operador e ano de análise.
+Busca livre (nome, país, bacia ou formação) e filtros por tipo, status, operador e ano de análise. Abaixo da busca, "N de M amostras" mostra quantas passam pelos filtros.
 \end_layout
 
 \begin_layout Itemize
-Cada card mostra país e bacia, nome, tipo (etiqueta colorida), formação e grau API; nas amostras importadas da pasta de cromatogramas, também operador, ano da análise e técnicas (FID, MS F1, MS F2).
+A tabela tem uma linha por amostra, com as colunas Amostra, País, Bacia, Formação, Tipo (com a cor do tipo), API, Ano, Operador e Técnica (FID, MS F1, MS F2). Clique no título de uma coluna para ordenar; as colunas de operador, ano e técnica só são preenchidas nas amostras importadas da pasta de cromatogramas. Com uma linha selecionada, o painel à direita mostra a ficha resumida da amostra.
 \end_layout
 
 \begin_layout Itemize
@@ -703,7 +828,7 @@ nolink "false"
 \end_layout
 
 \begin_layout Itemize
-Em cada card: "Ver detalhes" abre a ficha na aba Cromatogramas (Figura 
+No painel ao lado da tabela: "Abrir ficha" abre a ficha na aba Cromatogramas (Figura 
 \begin_inset CommandInset ref
 LatexCommand ref
 reference "fig:detalhes"
@@ -762,7 +887,7 @@ A ficha da amostra tem quatro abas e "Salvar ficha" grava os dados. Na aba Ficha
 \end_layout
 
 \begin_layout Itemize
-Tipo: Natural, Derramado, Combustível, Rocha geradora ou Outro. Status: Fresco ou Biodegradado; "Pendente" aparece ao editar uma amostra importada cujo status ainda não foi definido.
+Tipo: Óleo cru, Derramado, Combustível, Rocha geradora, Desemulsificante ou Outro. Status: Fresco ou Biodegradado; "Pendente" aparece ao editar uma amostra importada cujo status ainda não foi definido.
 \end_layout
 
 \begin_layout Itemize
@@ -878,7 +1003,7 @@ A tabela tem uma coluna por amostra e uma linha por propriedade: país, bacia, f
 \end_layout
 
 \begin_layout Itemize
-Com exatamente duas amostras marcadas, aparecem também o índice de similaridade com uma classificação em texto (por exemplo, "Muito Similares") e um gráfico de grau API e profundidade como percentual do maior valor entre as duas.
+Com exatamente duas amostras marcadas, aparecem também a similaridade de cadastro, com uma classificação em texto (por exemplo, "Pouco Similares"), e um gráfico de grau API e profundidade como percentual do maior valor entre as duas. A nota ao lado do percentual diz quantos critérios entraram na conta e lembra que ela não usa biomarcadores. Ano de descoberta ausente e status "Pendente" não contam como critério, e com menos de 3 critérios o programa não mostra percentual ("dados insuficientes"): duas amostras sem cadastro não são "100% parecidas".
 \end_layout
 
 \begin_layout Itemize
@@ -933,7 +1058,7 @@ Grau API e profundidade: média, desvio padrão (populacional, dividido por N), 
 \end_layout
 
 \begin_layout Itemize
-Distribuições por país, tipo e status, em texto e em gráfico; "(sem valor)" conta as amostras sem o campo preenchido.
+Distribuições por país, tipo e status, em gráfico. As amostras sem o campo preenchido ficam fora do gráfico, e uma nota diz quantas são. A tela rola.
 \end_layout
 
 \begin_layout Section
@@ -980,11 +1105,15 @@ Classificação
 \end_layout
 
 \begin_layout Itemize
-Escolha a amostra no combo "Amostra"; o painel "Dados da amostra" mostra as propriedades e a classificação atual.
+Escolha a amostra no combo "Amostra" (digite parte do nome para buscar) ou passe de uma para outra com os botões de seta, anterior e próxima; o painel "Dados da amostra" mostra as propriedades e a classificação atual.
 \end_layout
 
 \begin_layout Itemize
 "Sugestão pelo grau API": Leve, Médio, Pesado ou Extra-Pesado, só como apoio à decisão.
+\end_layout
+
+\begin_layout Itemize
+"Tipo de material sugerido pelos cromatogramas": o painel mostra o tipo sugerido pelos critérios do artigo do MPB (Ant/(Ant+P), 2-MA/ΣMP, perfil de n-alcanos, Pr/nC17 e RES/UCM do GC-FID), com os motivos. "Usar como tipo da amostra" grava a sugestão; sem GC-FID integrado, o resultado é "Indeterminado".
 \end_layout
 
 \begin_layout Itemize
@@ -1090,7 +1219,7 @@ Perfil Geoquímico
 \end_layout
 
 \begin_layout Itemize
-No topo: amostra, origem (FID ou MS) e categoria (texto livre, por exemplo "Terpanos").
+Na barra de comandos, numa linha só: amostra, origem (FID ou MS), categoria (texto livre, por exemplo "Terpanos") e os botões Salvar, Anexar imagem FID, Anexar imagem MS e Correlacionar com outras amostras. Abaixo, a tela tem duas zonas: picos e compostos à esquerda e razões diagnósticas à direita.
 \end_layout
 
 \begin_layout Itemize
@@ -1106,7 +1235,7 @@ Uma área corrigida à mão é gravada com "Salvar". Ao reimportar a pasta de cr
 \end_layout
 
 \begin_layout Itemize
-Razões diagnósticas: o combo "Sugestões" preenche a fórmula, que pode ser editada; "Calcular" mostra o valor sem gravar; "Registrar razão" grava; "Recalcular razões do catálogo" refaz as razões do catálogo do artigo a partir das áreas atuais. A tabela abaixo lista fórmula, valor e finalidade.
+Razões diagnósticas: a lista "Compostos da amostra" mostra cada composto com a área; duplo clique insere o nome do composto no campo "Fórmula" (por exemplo, Ts/(Ts + Tm)), e o valor aparece enquanto você digita, sem botão Calcular. "Sugestões" preenche a fórmula com razões do catálogo; "Registrar razão" grava a razão na amostra; "Recalcular razões do catálogo" refaz as razões do catálogo do artigo a partir das áreas atuais. Na tabela abaixo (fórmula, valor e finalidade), duplo clique numa razão registrada leva a fórmula de volta ao editor.
 \end_layout
 
 \begin_layout Itemize
@@ -1210,7 +1339,7 @@ status open
 \begin_inset Caption Standard
 
 \begin_layout Plain Layout
-Mapa de origem das amostras (óleos de referência com coordenadas aproximadas das bacias, só para ilustração)
+Mapa de origem das amostras (óleos de referência do Biomarker Guide, nas coordenadas das folhas da GeoMark), em modo offline
 \end_layout
 
 \end_inset
@@ -1224,7 +1353,7 @@ Mapa de origem das amostras (óleos de referência com coordenadas aproximadas d
 \end_layout
 
 \begin_layout Itemize
-Cada ponto é uma amostra, colorido pelo tipo: verde para Natural, laranja para Derramado, vermelho para Combustível, marrom para Rocha geradora e cinza para Outro.
+Cada ponto é uma amostra, colorido pelo tipo: verde para Óleo cru, laranja para Derramado, vermelho para Combustível, marrom para Rocha geradora, roxo para Desemulsificante e cinza para Outro.
 \end_layout
 
 \begin_layout Itemize
@@ -1367,6 +1496,26 @@ O ano da análise vem do nome do arquivo (…26.D = 2026), porque o relógio dos
 Amostra nova com perfil de óleo refinado (Ant/(Ant+P) > 0,05 e 2-MA/ΣMP > 0,04) já entra como Combustível; uma amostra já cadastrada com esse perfil ganha um alerta no Dashboard, e o tipo continua sendo escolha do usuário.
 \end_layout
 
+\begin_layout Itemize
+Cópias idênticas de uma corrida (mesma técnica, mesmo nome e mesmo tamanho dos dados, confirmadas pelo md5 quando necessário) são ignoradas. Se dois arquivos têm o mesmo nome e conteúdo diferente, o programa não escolhe um deles: avisa no relatório da importação.
+\end_layout
+
+\begin_layout Itemize
+No GC-FID, o pristano (Pr) e o fitano (Ph) são o pico mais saliente da janela de retenção, e não o mais próximo do tempo previsto; assim uma bossa da linha de base não é confundida com o pico.
+\end_layout
+
+\begin_layout Itemize
+Se a coluna foi trocada ou está em deriva, o programa casa a série de n-alcanos com a referência e corrige os tempos de retenção, com um aviso de integração ("Realinhado", no Dashboard), a menos que o padrão interno já concorde.
+\end_layout
+
+\begin_layout Itemize
+Comparação com o banco: para cada amostra nova com razões de biomarcadores, o relatório da importação lista as 3 amostras mais parecidas do banco, com tipo e r de Pearson, e a origem compatível. É só uma indicação: tipo e bacia da amostra não mudam.
+\end_layout
+
+\begin_layout Itemize
+Tipo da amostra nova: primeiro pelo nome (dosagem em ppm ou código DM-nnnn: Desemulsificante; rocha, xisto ou folhelho: Rocha geradora; TB ou B/T seguido de número: Derramado), depois pelo perfil dos cromatogramas e, se ainda ficar "Outro", pelo tipo em que as 3 mais parecidas do banco concordam (2 de 3, com r ≥ 0,80). Antes de gravar, o programa guarda uma cópia de segurança se o banco precisar ser migrado.
+\end_layout
+
 \begin_layout Section
 Gráficos
 \end_layout
@@ -1466,6 +1615,100 @@ Grade de cromatogramas m/z 191 com os picos integrados pintados
 \end_layout
 
 \begin_layout Itemize
+O primeiro campo escolhe o modo: "Grade de cromatogramas" (um painel por amostra), "Grade de fotos", "Sobreposição (overlay)" e "Cascata (empilhados)". A tela abre já com uma amostra com FID marcada.
+\end_layout
+
+\begin_layout Itemize
+Na lista de amostras, "Só amostras com cromatograma" esconde as que não têm; "Buscar amostra..." filtra pelo nome; "Marcar todas" e "Nenhuma" agem sobre as visíveis; o contador diz quantas estão marcadas e quantas estão visíveis. A divisória entre a lista e o gráfico pode ser arrastada.
+\end_layout
+
+\begin_layout Itemize
+"Sinal", "Janela" (tempo inicial e final, em minutos) e "Colunas" definem o que é desenhado.
+\end_layout
+
+\begin_layout Itemize
+Sobreposição: vários perfis no mesmo eixo, cada um com uma cor (paleta de Okabe-Ito, legível por quem tem daltonismo) e legenda. "Normalização": "Ao máximo de cada perfil" compara a forma; "Sinal absoluto (mesma escala)" compara as intensidades (Figura a seguir).
+\end_layout
+
+\begin_layout Itemize
+Cascata: os perfis ficam empilhados, com o nome da amostra ao lado, para comparar a forma sem que um cubra o outro.
+\end_layout
+
+\begin_layout Itemize
+"Exportar (PNG/SVG/PDF)" vale para a grade, a sobreposição e a cascata.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+placement H
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Graphics
+	filename imagens/tela_cromatogramas_overlay.png
+	width 85text%
+
+\end_inset
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Sobreposição (overlay) de três amostras no GC-FID
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+placement H
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Graphics
+	filename imagens/tela_cromatogramas_cascata.png
+	width 85text%
+
+\end_inset
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Cascata de três amostras no GC-FID
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Itemize
 "Pintar picos integrados": mostra a área de cada pico integrado, para conferir a integração automática.
 \end_layout
 
@@ -1535,7 +1778,125 @@ A origem só é sugerida quando a maioria das amostras de bacia conhecida mais p
 \end_layout
 
 \begin_layout Itemize
+A semelhança é um apoio à interpretação e não comprova a origem; a conclusão cabe ao especialista.
+\end_layout
+
+\begin_layout Itemize
 Óleos de referência do Biomarker Guide: o programa já vem com os 118 óleos de referência do Biomarker Guide (Peters et al., 2005): as 53 folhas da GeoMark (v. 2, cap. 18), entre elas Garoupa (Bacia de Campos), Candeias (Recôncavo) e Curimã (Ceará), com profundidade, latitude e longitude da folha e os perfis (GC, m/z 191, m/z 217) como fotos da amostra, e as 65 amostras das tabelas com dados de óleos individuais dos dois volumes: Sable Island E-48 (Tab. 7.5), óleos do Smackover (Tab. 7.6), derrame de diesel do Lachine Canal (Tab. 10.7, gravado como Derramado e Combustível), óleos do Monterey na Bacia de Santa Maria (Tabs. 13.9 e 16.2) e da República Tcheca (Tabs. 14.1 e 14.2). Ao abrir o banco, o programa confere esses óleos e grava o que falta: um banco novo já abre com eles, um óleo de referência apagado volta e uma versão nova do programa atualiza os óleos sozinha. Os 20 óleos de Peters et al. (2005) importados antes, com valores deslocados de uma folha, são corrigidos, sem duplicar.
+\end_layout
+
+\begin_layout Section
+Ferramentas: sugerir e revisar tipos
+\end_layout
+
+\begin_layout Standard
+Os tipos de amostra são Óleo cru, Derramado, Combustível, Rocha geradora, Desemulsificante e Outro. Duas ferramentas ajudam a tirar amostras de "Outro" e a conferir tipos já gravados; nenhuma muda nada sem a sua decisão.
+\end_layout
+
+\begin_layout Itemize
+"Ferramentas > Sugerir tipo das amostras \"Outro\"..." (também na barra de ferramentas): para cada amostra "Outro", usa o nome, depois o perfil dos cromatogramas e, por fim, o consenso das 3 mais parecidas do banco (marcado como "pelos vizinhos"). Mostra quantas amostras mudariam de tipo e só grava se você confirmar, depois de guardar uma cópia de segurança. Em seguida abre a revisão de tipos.
+\end_layout
+
+\begin_layout Itemize
+"Ferramentas > Revisar tipos que discordam das amostras parecidas...": lista as amostras cujo tipo é diferente do consenso das 3 mais parecidas (r ≥ 0,80). Nada vem marcado: um óleo de reservatório biodegradado, por exemplo, pode parecer um derramado sem ser. Marque as que devem mudar e clique em "Aplicar marcadas".
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+placement H
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Graphics
+	filename imagens/tela_revisar_tipos.png
+	width 60text%
+
+\end_inset
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Revisar tipos que discordam das amostras parecidas
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Section
+Cópias de segurança automáticas
+\end_layout
+
+\begin_layout Standard
+Antes de qualquer operação que altera muitas amostras de uma vez, o programa grava uma cópia do banco aberto na pasta "backups", ao lado do arquivo .db. Isso acontece antes de migrar o banco para um esquema mais novo (ao abrir um banco de versão anterior), antes de mesclar outro banco e antes de aplicar tipos em massa ("Sugerir tipo" e "Revisar tipos").
+\end_layout
+
+\begin_layout Itemize
+O nome da cópia traz a data, a hora e o motivo: nome.backup-AAAAMMDD-HHMMSS-mmm-motivo.db, com motivo migracao, mesclagem ou tipos.
+\end_layout
+
+\begin_layout Itemize
+Ficam guardadas as 5 cópias mais recentes de cada banco. Para voltar atrás, feche o programa e copie a cópia desejada por cima do .db (ou abra a cópia pelo menu Arquivo).
+\end_layout
+
+\begin_layout Itemize
+Se a cópia não puder ser gravada (disco cheio, por exemplo), o programa avisa e não executa a operação.
+\end_layout
+
+\begin_layout Section
+Avisos de licenças de terceiros
+\end_layout
+
+\begin_layout Standard
+O código do GeoForense é distribuído sob a licença MIT, e os pacotes de instalação levam componentes de terceiros, cada um com a sua licença. O menu "Ajuda > Licenças de terceiros..." lista esses componentes e resume os dados que o programa grava e a rede que ele usa; os textos completos acompanham a instalação, na pasta licenses. Como o programa usa o Qt Charts (GPL v3), o executável distribuído como um todo fica sujeito aos termos da GPL v3.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+placement H
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Graphics
+	filename imagens/tela_licencas.png
+	width 55text%
+
+\end_inset
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Ajuda > Licenças de terceiros
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
 \end_layout
 
 \end_body
