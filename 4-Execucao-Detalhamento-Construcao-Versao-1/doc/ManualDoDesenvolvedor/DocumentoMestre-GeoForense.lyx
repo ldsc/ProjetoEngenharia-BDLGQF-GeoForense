@@ -86,7 +86,7 @@
 \spacing onehalf
 \use_hyperref true
 \pdf_title "GeoForense - Manual do Desenvolvedor"
-\pdf_author "Igor Benjamin de Souza, Damaris Machado de Araujo, Letícia Gomes Campo Claro"
+\pdf_author "Igor Benjamin de Souza"
 \pdf_subject "Trabalho de Programação Prática - LENEP/UENF"
 \pdf_keywords "geoquímica forense, banco de dados, Qt, C++"
 \pdf_bookmarks true
