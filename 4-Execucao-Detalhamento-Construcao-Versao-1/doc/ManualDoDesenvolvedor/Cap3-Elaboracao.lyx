@@ -121,31 +121,31 @@ Um Sistema de Gerenciamento de Banco de Dados (SGBD) deve oferecer um conjunto d
 \end_layout
 
 \begin_layout Itemize
-Controle de redundância — evitar que a mesma informação seja armazenada mais de uma vez de forma inconsistente;
+Controle de redundância: evitar que a mesma informação seja armazenada mais de uma vez de forma inconsistente;
 \end_layout
 
 \begin_layout Itemize
-Restrição a acesso não autorizado — permitir controle sobre quem pode ler ou modificar os dados;
+Restrição a acesso não autorizado: permitir controle sobre quem pode ler ou modificar os dados;
 \end_layout
 
 \begin_layout Itemize
-Armazenamento persistente — garantir que os dados permaneçam disponíveis entre execuções do programa;
+Armazenamento persistente: garantir que os dados permaneçam disponíveis entre execuções do programa;
 \end_layout
 
 \begin_layout Itemize
-Estruturas para consulta eficiente — permitir busca, inserção e atualização de forma rápida mesmo com grande volume de amostras;
+Estruturas para consulta eficiente: permitir busca, inserção e atualização de forma rápida mesmo com grande volume de amostras;
 \end_layout
 
 \begin_layout Itemize
-Representação de relacionamentos complexos — amostras podem se relacionar entre si (comparações, classificações) sem duplicação de dados;
+Representação de relacionamentos complexos: amostras podem se relacionar entre si (comparações, classificações) sem duplicação de dados;
 \end_layout
 
 \begin_layout Itemize
-Backup e restauração — garantir a integridade dos dados mesmo em caso de falha, e permitir o compartilhamento do banco entre laboratórios;
+Backup e restauração: garantir a integridade dos dados mesmo em caso de falha, e permitir o compartilhamento do banco entre laboratórios;
 \end_layout
 
 \begin_layout Itemize
-Restrições de integridade — impedir a inserção de dados inconsistentes (ex.: tipo ou status de amostra fora dos valores permitidos).
+Restrições de integridade: impedir a inserção de dados inconsistentes (ex.: tipo ou status de amostra fora dos valores permitidos).
 \end_layout
 
 \begin_layout Subsection
@@ -157,27 +157,27 @@ Amostras de óleo, no contexto da geoquímica forense, são caracterizadas por p
 \end_layout
 
 \begin_layout Itemize
-Origem geológica — país, bacia sedimentar e formação onde a amostra foi coletada;
+Origem geológica: país, bacia sedimentar e formação onde a amostra foi coletada;
 \end_layout
 
 \begin_layout Itemize
-Tipo — óleo cru (amostra coletada diretamente de reservatório ou afloramento) ou derramado (amostra proveniente de vazamento/derramamento) — além de combustível, extrato de rocha geradora, desemulsificante (ensaios com produto dosado em ppm) e outro, para as demais amostras analisadas no laboratório —, distinção central para a geoquímica forense, que frequentemente precisa diferenciar exsudação natural de contaminação antrópica;
+Tipo: óleo cru (amostra coletada diretamente de reservatório ou afloramento) ou derramado (amostra proveniente de vazamento/derramamento) — além de combustível, extrato de rocha geradora, desemulsificante (ensaios com produto dosado em ppm) e outro, para as demais amostras analisadas no laboratório —, distinção central para a geoquímica forense, que frequentemente precisa diferenciar exsudação natural de contaminação antrópica;
 \end_layout
 
 \begin_layout Itemize
-Status de conservação — fresco ou biodegradado (ou pendente, enquanto a amostra ainda não foi avaliada). A biodegradação altera progressivamente a composição química do óleo (consumindo preferencialmente hidrocarbonetos mais leves), o que afeta diretamente as técnicas de comparação e correlação entre amostras;
+Status de conservação: fresco ou biodegradado (ou pendente, enquanto a amostra ainda não foi avaliada). A biodegradação altera progressivamente a composição química do óleo (consumindo preferencialmente hidrocarbonetos mais leves), o que afeta diretamente as técnicas de comparação e correlação entre amostras;
 \end_layout
 
 \begin_layout Itemize
-Grau API — medida padrão da indústria do petróleo que classifica o óleo por densidade (leve, médio, pesado ou extrapesado);
+Grau API: medida padrão da indústria do petróleo que classifica o óleo por densidade (leve, médio, pesado ou extrapesado);
 \end_layout
 
 \begin_layout Itemize
-Profundidade e ano de descoberta — contexto de ocorrência da amostra;
+Profundidade e ano de descoberta: contexto de ocorrência da amostra;
 \end_layout
 
 \begin_layout Itemize
-Localização geográfica (latitude/longitude) — permite o mapeamento da origem da amostra, de particular relevância para amostras do tipo derramado, possibilitando a correlação espacial com fontes conhecidas de contaminação.
+Localização geográfica (latitude/longitude): permite o mapeamento da origem da amostra, de particular relevância para amostras do tipo derramado, possibilitando a correlação espacial com fontes conhecidas de contaminação.
 \end_layout
 
 \begin_layout Standard
@@ -217,27 +217,27 @@ Em UML, um pacote é um mecanismo de agrupamento genérico que contém elementos
 \end_layout
 
 \begin_layout Itemize
-Pacote Óleo — contém a entidade que representa a amostra de óleo, suas propriedades geológicas e físico-químicas, o serviço responsável por seu ciclo de vida (cadastro, cache e consulta) e o serviço responsável pelo perfil geoquímico (compostos, biomarcadores e razões);
+Pacote Óleo: contém a entidade que representa a amostra de óleo, suas propriedades geológicas e físico-químicas, o serviço responsável por seu ciclo de vida (cadastro, cache e consulta) e o serviço responsável pelo perfil geoquímico (compostos, biomarcadores e razões);
 \end_layout
 
 \begin_layout Itemize
-Pacote Persistência — contém a estrutura responsável pelo armazenamento, consulta, exportação e importação dos dados das amostras e de seus perfis geoquímicos no banco SQLite;
+Pacote Persistência: contém a estrutura responsável pelo armazenamento, consulta, exportação e importação dos dados das amostras e de seus perfis geoquímicos no banco SQLite;
 \end_layout
 
 \begin_layout Itemize
-Pacote Análise — contém a lógica de comparação, análise estatística, classificação, correlação por biomarcadores e análise multivariada (PCA e agrupamento hierárquico) das amostras;
+Pacote Análise: contém a lógica de comparação, análise estatística, classificação, correlação por biomarcadores e análise multivariada (PCA e agrupamento hierárquico) das amostras;
 \end_layout
 
 \begin_layout Itemize
-Pacote Integração automática — contém a leitura dos arquivos do equipamento, a integração automática dos picos, o catálogo de razões diagnósticas, os grupos de amostras, a biblioteca de óleos de referência e a busca de similaridade e origem;
+Pacote Integração automática: contém a leitura dos arquivos do equipamento, a integração automática dos picos, o catálogo de razões diagnósticas, os grupos de amostras, a biblioteca de óleos de referência e a busca de similaridade e origem;
 \end_layout
 
 \begin_layout Itemize
-Pacote Relatório — contém a lógica de geração de relatórios a partir dos dados armazenados;
+Pacote Relatório: contém a lógica de geração de relatórios a partir dos dados armazenados;
 \end_layout
 
 \begin_layout Itemize
-Pacote Interface — contém a estrutura da interface gráfica (janela principal, abas e diálogos).
+Pacote Interface: contém a estrutura da interface gráfica (janela principal, abas e diálogos).
 \end_layout
 
 \begin_layout Section

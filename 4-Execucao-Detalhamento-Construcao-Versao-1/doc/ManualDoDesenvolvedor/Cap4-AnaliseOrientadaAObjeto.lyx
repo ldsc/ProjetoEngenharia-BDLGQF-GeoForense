@@ -1454,7 +1454,7 @@ name "fig:sequencia_perfil"
 
 \end_inset
 
-Diagrama de sequência — Registrar Perfil Geoquímico
+Diagrama de sequência: Registrar Perfil Geoquímico
 \end_layout
 
 \end_inset
@@ -1514,7 +1514,7 @@ name "fig:colaboracao_perfil"
 
 \end_inset
 
-Diagrama de colaboração — Registrar Perfil Geoquímico
+Diagrama de colaboração: Registrar Perfil Geoquímico
 \end_layout
 
 \end_inset
@@ -1563,7 +1563,7 @@ name "fig:estados_amostra"
 
 \end_inset
 
-Diagrama de máquina de estado — ciclo de vida da amostra
+Diagrama de máquina de estado: ciclo de vida da amostra
 \end_layout
 
 \end_inset
@@ -1612,7 +1612,7 @@ name "fig:atividades_perfil"
 
 \end_inset
 
-Diagrama de atividades — processamento do perfil geoquímico
+Diagrama de atividades: processamento do perfil geoquímico
 \end_layout
 
 \end_inset

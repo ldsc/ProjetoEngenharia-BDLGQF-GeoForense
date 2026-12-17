@@ -2407,8 +2407,8 @@ no basta</translation>
     </message>
     <message>
         <location filename="../ui/MainWindowMenuBar.cpp" line="168"/>
-        <source>&lt;h3&gt;GeoForense&lt;/h3&gt;&lt;p&gt;Versão 1.0&lt;/p&gt;&lt;p&gt;&lt;b&gt;Equipe:&lt;/b&gt;&lt;br&gt;Igor Benjamin de Souza&lt;br&gt;Damaris Machado de Araujo&lt;br&gt;Leticia Gomes Campo Claro&lt;/p&gt;&lt;p&gt;&lt;b&gt;Orientação:&lt;/b&gt;&lt;br&gt;Dr. Laércio Lopes Martins (Orientador)&lt;br&gt;Profª Drª Georgiana Feitosa da Cruz (Coorientadora)&lt;/p&gt;</source>
-        <translation>&lt;h3&gt;GeoForense&lt;/h3&gt;&lt;p&gt;Versión 1.0&lt;/p&gt;&lt;p&gt;&lt;b&gt;Equipo:&lt;/b&gt;&lt;br&gt;Igor Benjamin de Souza&lt;br&gt;Damaris Machado de Araujo&lt;br&gt;Leticia Gomes Campo Claro&lt;/p&gt;&lt;p&gt;&lt;b&gt;Dirección:&lt;/b&gt;&lt;br&gt;Dr. Laércio Lopes Martins (Director)&lt;br&gt;Profª Drª Georgiana Feitosa da Cruz (Codirectora)&lt;/p&gt;</translation>
+        <source>&lt;h3&gt;GeoForense&lt;/h3&gt;&lt;p&gt;Versão 1.0&lt;/p&gt;&lt;p&gt;&lt;b&gt;Equipe:&lt;/b&gt;&lt;br&gt;Igor Benjamin de Souza&lt;/p&gt;&lt;p&gt;&lt;b&gt;Orientação:&lt;/b&gt;&lt;br&gt;Dr. Laércio Lopes Martins (Orientador)&lt;br&gt;Profª Drª Georgiana Feitosa da Cruz (Coorientadora)&lt;/p&gt;</source>
+        <translation>&lt;h3&gt;GeoForense&lt;/h3&gt;&lt;p&gt;Versión 1.0&lt;/p&gt;&lt;p&gt;&lt;b&gt;Equipo:&lt;/b&gt;&lt;br&gt;Igor Benjamin de Souza&lt;/p&gt;&lt;p&gt;&lt;b&gt;Dirección:&lt;/b&gt;&lt;br&gt;Dr. Laércio Lopes Martins (Director)&lt;br&gt;Profª Drª Georgiana Feitosa da Cruz (Codirectora)&lt;/p&gt;</translation>
     </message>
     <message>
         <location filename="../ui/MainWindowMenuBar.cpp" line="45"/>
@@ -4332,16 +4332,6 @@ El petróleo de yacimiento biodegradado también aparece como &quot;Derramado&qu
         <location filename="../ui/WelcomeDialogPanels.cpp" line="48"/>
         <source>Igor Benjamin de Souza (Aluno)</source>
         <translation>Igor Benjamin de Souza (Estudiante)</translation>
-    </message>
-    <message>
-        <location filename="../ui/WelcomeDialogPanels.cpp" line="49"/>
-        <source>Damaris Machado de Araujo (Aluna)</source>
-        <translation>Damaris Machado de Araujo (Estudiante)</translation>
-    </message>
-    <message>
-        <location filename="../ui/WelcomeDialogPanels.cpp" line="50"/>
-        <source>Letícia Gomes Campo Claro (Aluna)</source>
-        <translation>Letícia Gomes Campo Claro (Estudiante)</translation>
     </message>
     <message>
         <location filename="../ui/WelcomeDialogPanels.cpp" line="52"/>

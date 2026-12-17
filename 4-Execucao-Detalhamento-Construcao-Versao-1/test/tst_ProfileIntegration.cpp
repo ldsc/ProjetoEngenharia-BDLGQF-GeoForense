@@ -235,7 +235,7 @@ ImportReport TestProfileIntegration::relatorioSintetico()
     run.run.technique = QStringLiteral("MS");
     run.run.fraction = QStringLiteral("F1");
     run.run.fileName = QStringLiteral("MS2MA1326.D");
-    run.run.operatorName = QStringLiteral("Damaris");
+    run.run.operatorName = QStringLiteral("Operador A");
     run.run.analysisYear = 2026;
     run.run.acquiredAt = QDateTime(QDate(2012, 9, 4), QTime(23, 0));
     run.run.isSelected = true;
@@ -271,7 +271,7 @@ void TestProfileIntegration::gravacaoEmLoteNaoDuplicaAoReimportar()
     QCOMPARE(oil->type(), QStringLiteral("Derramado"));
     QCOMPARE(oil->status(), Oil::pendingStatus());
     QCOMPARE(service.getRuns(oil->id()).size(), 1);
-    QCOMPARE(service.operatorsByOil().value(oil->id()), QStringList{QStringLiteral("Damaris")});
+    QCOMPARE(service.operatorsByOil().value(oil->id()), QStringList{QStringLiteral("Operador A")});
     QCOMPARE(geo.getCompoundsByOil(oil->id()).size(), 3);  // substituidos, nao somados
     QCOMPARE(geo.getCompoundsByOil(oil->id()).first().category, QStringLiteral("Terpanos (m/z 191)"));
     bool achou = false;

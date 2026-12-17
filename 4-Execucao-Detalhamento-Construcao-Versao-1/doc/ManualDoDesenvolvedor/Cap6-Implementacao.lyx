@@ -117,7 +117,7 @@ O pacote Óleo reúne a entidade de domínio (Oil) e o serviço responsável por
 \end_layout
 
 \begin_layout Standard
-Oil.h — declaração completa da entidade de domínio:
+Oil.h: declaração completa da entidade de domínio:
 \end_layout
 
 \begin_layout Standard
@@ -144,7 +144,7 @@ tt] {../../src/core/Oil.h}
 \end_layout
 
 \begin_layout Standard
-OilServiceQuery.cpp — getOilsFiltered(), consulta com filtros sobre o cache:
+OilServiceQuery.cpp: getOilsFiltered(), consulta com filtros sobre o cache:
 \end_layout
 
 \begin_layout Standard
@@ -322,7 +322,7 @@ Pacote Interface
 \end_layout
 
 \begin_layout Standard
-O pacote Interface nunca acessa DatabaseManager ou SQL diretamente — toda comunicação passa por um Service. Os dois arquivos a seguir ilustram os dois padrões de uso mais comuns: um diálogo que grava uma amostra via OilService (AddOilDialog) e um widget que só lê e exibe dados agregados via um Service de análise (DashboardWidget). O AddOilDialog também aparece embutido na ficha da amostra (OilSheetDialog), que a Biblioteca abre para cadastrar, ver ou editar: abas Ficha, Cromatogramas (SampleRunsPanel, com SampleTraceView e o anexo de pastas .D ou arquivos FID/MS a esta amostra pelo ImportChromatogramsDialog), Perfis e fotos (SamplePhotosPanel) e Razões e compostos (SampleRatiosPanel).
+O pacote Interface nunca acessa DatabaseManager ou SQL diretamente: toda comunicação passa por um Service. Os dois arquivos a seguir ilustram os dois padrões de uso mais comuns: um diálogo que grava uma amostra via OilService (AddOilDialog) e um widget que só lê e exibe dados agregados via um Service de análise (DashboardWidget). O AddOilDialog também aparece embutido na ficha da amostra (OilSheetDialog), que a Biblioteca abre para cadastrar, ver ou editar: abas Ficha, Cromatogramas (SampleRunsPanel, com SampleTraceView e o anexo de pastas .D ou arquivos FID/MS a esta amostra pelo ImportChromatogramsDialog), Perfis e fotos (SamplePhotosPanel) e Razões e compostos (SampleRatiosPanel).
 \end_layout
 
 \begin_layout Standard

@@ -302,7 +302,7 @@ name "fig:caso_uso_cadastrar_amostra"
 
 \end_inset
 
-Diagrama de caso de uso específico — Cadastrar Amostra de Óleo
+Diagrama de caso de uso específico: Cadastrar Amostra de Óleo
 \end_layout
 
 \end_inset
@@ -343,7 +343,7 @@ name "fig:caso_uso_comparar_amostras"
 
 \end_inset
 
-Diagrama de caso de uso específico — Comparar Amostras de Óleo
+Diagrama de caso de uso específico: Comparar Amostras de Óleo
 \end_layout
 
 \end_inset
@@ -384,7 +384,7 @@ name "fig:caso_uso_classificar_amostra"
 
 \end_inset
 
-Diagrama de caso de uso específico — Classificar Amostra de Óleo
+Diagrama de caso de uso específico: Classificar Amostra de Óleo
 \end_layout
 
 \end_inset
@@ -425,7 +425,7 @@ name "fig:caso_uso_exportar_importar"
 
 \end_inset
 
-Diagrama de caso de uso específico — Exportar/Importar Banco de Dados
+Diagrama de caso de uso específico: Exportar/Importar Banco de Dados
 \end_layout
 
 \end_inset

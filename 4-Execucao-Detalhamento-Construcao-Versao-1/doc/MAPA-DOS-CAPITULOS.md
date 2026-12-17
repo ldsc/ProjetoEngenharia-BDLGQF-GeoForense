@@ -41,9 +41,12 @@ Nosso: `ManualDoUsuario/ManualDoUsuario-GeoForense.lyx` (um arquivo só, com PDF
 
 | Etapa | Onde está | Situação |
 |---|---|---|
-| 0 Proposta do desafio | `0-PropostaDeDesafio-…` (ainda o modelo) | Falta o documento |
-| 1 Pré-projeto | `1-PreProjeto-IdentificacaoDaProposta/PreProjeto.md` | Em Markdown, sem LyX/PDF |
-| 2 Projeto | `2-Projeto-IdentificacaoDaProposta/Projeto.md` | Em Markdown, sem LyX/PDF |
-| 3 Modelos de engenharia | Diagramas em `4-…/uml/` (`.puml` e `.png`); a pasta 3 ainda é o modelo | Fonte PlantUML existe; falta texto/PDF da etapa |
+| 0 Proposta do desafio | `0-PropostaDeDesafio-…/lyx/` | LyX e PDF prontos |
+| 1 Pré-projeto | `1-PreProjeto-…/lyx/` | LyX e PDF prontos |
+| 2 Projeto | `2-Projeto-…/lyx/` | LyX e PDF prontos |
+| 3 Modelos de engenharia | `3-Execucao-ModelosDeEngenharia/lyx/` e `uml/` | LyX e PDF prontos, com os fontes PlantUML |
 | 4 Execução | `4-…/src`, `test`, `doc` | Uma versão (1.0), sem a divisão `src/v0.1…` |
-| Tags e CHANGELOG | `CHANGELOG.md` | `PreProjeto-final`, `Projeto-final`, `v1.0-final` |
+| Tags e CHANGELOG | `CHANGELOG.md` | uma tag por etapa |
+
+O texto dos capítulos de modelagem da etapa 3 é o mesmo dos capítulos 2 a 5 do
+Manual do Desenvolvedor, com as mesmas figuras.

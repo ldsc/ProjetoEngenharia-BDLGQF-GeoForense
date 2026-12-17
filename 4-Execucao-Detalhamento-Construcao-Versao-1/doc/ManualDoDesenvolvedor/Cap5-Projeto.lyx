@@ -125,7 +125,7 @@ Política de exclusão em cascata: ao excluir uma amostra (OilService::deleteOil
 \end_layout
 
 \begin_layout Section
-Projeto orientado a objeto — POO
+Projeto orientado a objeto: POO
 \end_layout
 
 \begin_layout Standard
@@ -168,7 +168,7 @@ name "fig:classes_interface"
 
 \end_inset
 
-Diagrama de classes de interface — mapa e perfil geoquímico
+Diagrama de classes de interface: mapa e perfil geoquímico
 \end_layout
 
 \end_inset

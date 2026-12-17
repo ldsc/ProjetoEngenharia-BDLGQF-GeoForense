@@ -46,8 +46,6 @@ QWidget *WelcomeDialog::buildTeamPanel()
     auto *teamFrame = makePanel(tr("Equipe"));
     auto *teamLayout = qobject_cast<QVBoxLayout *>(teamFrame->layout());
     teamLayout->addWidget(makeBodyLabel(teamFrame, tr("Igor Benjamin de Souza (Aluno)")));
-    teamLayout->addWidget(makeBodyLabel(teamFrame, tr("Damaris Machado de Araujo (Aluna)")));
-    teamLayout->addWidget(makeBodyLabel(teamFrame, tr("Letícia Gomes Campo Claro (Aluna)")));
 
     auto *advisorsFrame = makePanel(tr("Orientação"));
     auto *advisorsLayout = qobject_cast<QVBoxLayout *>(advisorsFrame->layout());

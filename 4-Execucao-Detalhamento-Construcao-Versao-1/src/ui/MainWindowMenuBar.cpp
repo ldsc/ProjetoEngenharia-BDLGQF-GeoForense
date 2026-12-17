@@ -168,9 +168,7 @@ void MainWindow::onAbout()
         tr("<h3>GeoForense</h3>"
            "<p>Versão 1.0</p>"
            "<p><b>Equipe:</b><br>"
-           "Igor Benjamin de Souza<br>"
-           "Damaris Machado de Araujo<br>"
-           "Leticia Gomes Campo Claro</p>"
+           "Igor Benjamin de Souza</p>"
            "<p><b>Orientação:</b><br>"
            "Dr. Laércio Lopes Martins (Orientador)<br>"
            "Profª Drª Georgiana Feitosa da Cruz (Coorientadora)</p>"));

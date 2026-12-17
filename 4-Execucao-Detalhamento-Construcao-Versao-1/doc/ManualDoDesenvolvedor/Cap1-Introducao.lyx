@@ -177,7 +177,7 @@ Possibilitar a visualização geográfica da origem das amostras cadastradas, co
 \end_layout
 
 \begin_layout Itemize
-Possibilitar o registro do perfil geoquímico de cada amostra — compostos e biomarcadores identificados nos cromatogramas de FID e de massas, com suas respectivas abundâncias, e o cálculo de razões diagnósticas entre compostos;
+Possibilitar o registro do perfil geoquímico de cada amostra: compostos e biomarcadores identificados nos cromatogramas de FID e de massas, com suas respectivas abundâncias, e o cálculo de razões diagnósticas entre compostos;
 \end_layout
 
 \begin_layout Itemize
@@ -185,7 +185,7 @@ Possibilitar a correlação de uma amostra recém-cadastrada com as demais amost
 \end_layout
 
 \begin_layout Itemize
-Possibilitar a análise multivariada das amostras — análise de componentes principais (PCA) e agrupamento hierárquico (dendrograma) — a partir das razões diagnósticas registradas;
+Possibilitar a análise multivariada das amostras: análise de componentes principais (PCA) e agrupamento hierárquico (dendrograma) — a partir das razões diagnósticas registradas;
 \end_layout
 
 \begin_layout Itemize

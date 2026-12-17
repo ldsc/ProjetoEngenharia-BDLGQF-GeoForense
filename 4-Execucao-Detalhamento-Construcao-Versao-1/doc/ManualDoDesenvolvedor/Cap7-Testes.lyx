@@ -349,7 +349,7 @@ Detalhes completos no commit 2e38ef8 ("Fase 4: implementa ExportService (PDF/rel
 \end_layout
 
 \begin_layout Section
-CI — Qt/MSVC no runner Windows
+CI: Qt/MSVC no runner Windows
 \end_layout
 
 \begin_layout Standard
