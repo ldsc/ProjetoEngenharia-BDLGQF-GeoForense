@@ -175,6 +175,13 @@
 
 \begin_layout Chapter
 Descrição da Proposta
+\begin_inset CommandInset label
+LatexCommand label
+name "cha:Descrição-da-Proposta"
+
+\end_inset
+
+
 \end_layout
 
 \begin_layout Standard
@@ -185,53 +192,11 @@ status open
 
 
 \backslash
-fancyhead[L]{Desenvolvimento do Projeto de Engenharia - Descrição do Desafio tecnológico - Proposta}
-\end_layout
-
-\begin_layout Plain Layout
-
-
+lhead{
 \backslash
-fancyhead[C]{}
-\end_layout
-
-\begin_layout Plain Layout
-
-
+thechapter
 \backslash
-fancyhead[R]{
-\backslash
-thepage}
-\end_layout
-
-\begin_layout Plain Layout
-
-
-\backslash
-fancyfoot[L]{NomeProfessor-Cliente}
-\end_layout
-
-\begin_layout Plain Layout
-
-
-\backslash
-fancyfoot[C]{}
-\end_layout
-
-\begin_layout Plain Layout
-
-
-\backslash
-fancyfoot[R]{
-\backslash
-today}
-\end_layout
-
-\begin_layout Plain Layout
-
-
-\backslash
-pagenumbering{arabic}
+space - Descrição da Proposta}
 \end_layout
 
 \end_inset
@@ -240,140 +205,29 @@ pagenumbering{arabic}
 \end_layout
 
 \begin_layout Standard
-\begin_inset Note Note
-status open
-
-\begin_layout Plain Layout
-Substitua "NomeDoProfessorQueElaborouODesafio" por seu nome e sobrenome
-\end_layout
-
-\end_inset
-
-
-\begin_inset Note Note
-status open
-
-\begin_layout Plain Layout
-Jamais retire o 
-\backslash
-today ele vai colocar data no material impresso
-\end_layout
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Standard
-Apresenta-se aqui a proposta de desenvolvimento de um projeto de engenharia que visa ...
-\begin_inset Note Note
-status open
-
-\begin_layout Plain Layout
-descrição em um parágrafo
-\end_layout
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Description
-Nota:
- esta proposta tem como base a metodologia apresentada no documento 
-\begin_inset CommandInset href
-LatexCommand href
-name "Metodologia-Instrucoes-Etapas.pdf"
-target "https://github.com/ldsc/LDSC-ProjetoEngenharia-0-Metodologia-Instrucoes-Etapas/blob/main/0-Metodologia-Instrucoes-Etapas/lyx/ProjetoEngenharia-0-Metodologia-Instrucoes-Etapas.pdf"
-literal "false"
-
-\end_inset
-
-.
+Esta proposta apresenta um projeto de engenharia de software para a geoquímica forense do petróleo: um banco de dados com interface gráfica que reúne as amostras e os cromatogramas do Laboratório de Geoquímica Forense do LENEP e ajuda a identificar a origem de óleos derramados.
 \end_layout
 
 \begin_layout Section
 Título da proposta
+\begin_inset CommandInset label
+LatexCommand label
+name "sec:Titulo"
+
+\end_inset
+
+
 \end_layout
 
 \begin_layout Itemize
-Título:
- 
+GeoForense (BDLGQF): banco de dados do Laboratório de Geoquímica Forense para cadastro, comparação e correlação de amostras de óleo.
 \end_layout
 
 \begin_layout Section
 Convocação
-\end_layout
-
-\begin_layout Itemize
-[ ] Projeto da UENF [ ] Projeto do CCT [ ] Projeto do LENEP :
- nome do professor
-\end_layout
-
-\begin_layout Itemize
-[ ] Projeto de extensão:
- nome da empresa de engenharia 
-\end_layout
-
-\begin_layout Section
-Atendimento obrigação?
- 
-\end_layout
-
-\begin_layout Itemize
-[ ] sim - anp.
-\end_layout
-
-\begin_layout Itemize
-[ ] sim disciplinas modelagem computacional:
- Introdução ao Projeto de Engenharia,
- Programação Orientada a Objeto em C++ e Projeto de Software Aplicado à Engenharia (antiga programação prática).
-\end_layout
-
-\begin_layout Itemize
-[ ] sim - TCC do curso de engenharia de petróleo.
-\end_layout
-
-\begin_layout Itemize
-[ ] não.
-\end_layout
-
-\begin_layout Section
-Área,
- tema e sub-tema 
-\end_layout
-
-\begin_layout Itemize
-Título da área do conhecimento.
- 
-\end_layout
-
-\begin_deeper
-\begin_layout Description
-Dica:
- Ver áreas do conhecimento no 
-\begin_inset CommandInset href
-LatexCommand href
-name "site do CNPq"
-target "https://lattes.cnpq.br/web/dgp/arvore-do-conhecimento"
-literal "false"
-
-\end_inset
-
- ou no arquivo TabelaAreasConhecimento-Assuntos.dat.
- O projeto pode envolver várias áreas do conhecimento,
- mas deve ter como foco principal as áreas de engenharia e modelagem computacional.
-\end_layout
-
-\end_deeper
-\begin_layout Itemize
-Título do tema específico.
-\begin_inset Note Note
-status open
-
-\begin_layout Plain Layout
-o nome deve refletir o tema específico
-\end_layout
+\begin_inset CommandInset label
+LatexCommand label
+name "sec:Convocacao"
 
 \end_inset
 
@@ -381,325 +235,273 @@ o nome deve refletir o tema específico
 \end_layout
 
 \begin_layout Itemize
-Título do sub-tema.
-\begin_inset Note Note
-status open
-
-\begin_layout Plain Layout
-Informe sub-temas associados
+Projeto do LENEP, proposto ao Prof. André Duarte Bueno e orientado pelo Dr. Laércio Lopes Martins e pela Profª Drª Georgiana Feitosa da Cruz, do Laboratório de Geoquímica Forense.
 \end_layout
+
+\begin_layout Section
+Atendimento de obrigação
+\begin_inset CommandInset label
+LatexCommand label
+name "sec:Obrigacao"
 
 \end_inset
 
 
 \end_layout
 
-\begin_layout Section
-Descrição do desafio tecnológico 
-\end_layout
-
 \begin_layout Itemize
-Descrição do desafio tecnológico 
-\begin_inset Note Note
-status open
-
-\begin_layout Plain Layout
-descrição da proposta sobre a ótica do problema de engenharia
+Sim, disciplina de modelagem computacional: Programação Prática.
 \end_layout
+
+\begin_layout Section
+Área, tema e sub-tema
+\begin_inset CommandInset label
+LatexCommand label
+name "sec:Area"
 
 \end_inset
 
-.
-\end_layout
 
-\begin_deeper
-\begin_layout Itemize
-Coloque aqui uma breve descrição do desafio tecnológico.
 \end_layout
 
 \begin_layout Itemize
-Se necessário adicionar imagens e tabelas,
- referenciar artigos e livros,
- pode adicionar links para imagens e documentos externos.
+
+\series bold
+Área:
+\series default
+ Engenharias (Engenharia de Petróleo) e Ciência da Computação (Engenharia de Software).
 \end_layout
 
-\end_deeper
+\begin_layout Itemize
+
+\series bold
+Tema:
+\series default
+ geoquímica forense do petróleo.
+\end_layout
+
+\begin_layout Itemize
+
+\series bold
+Sub-tema:
+\series default
+ gestão de dados de amostras e correlação óleo-óleo por biomarcadores.
+\end_layout
+
 \begin_layout Section
-Objetivo geral 
-\end_layout
-
-\begin_layout Itemize
-Breve descrição do objetivo.
- 
-\end_layout
-
-\begin_deeper
-\begin_layout Description
-Nota:
- Foco no problema de engenharia e não na solução.
- Para as disciplina de modelagem computacional relacionar com modelos computacionais associados.
-\end_layout
-
-\end_deeper
-\begin_layout Section
-Solução esperada - Tipo
-\end_layout
-
-\begin_layout Itemize
-Tipo do produto final,
- exemplo um software,
- um equipamento,
- uma metodologia.
-\end_layout
-
-\begin_deeper
-\begin_layout Description
-Nota:
- Foco na solução a ser desenvolvida.
- Para as disciplina de modelagem computacional o produto é sempre um software ou algoritmo.
-\end_layout
-
-\end_deeper
-\begin_layout Section
-Solução esperada - Descrição
-\end_layout
-
-\begin_layout Itemize
-Breve descrição do tipo de solução esperada.
-\end_layout
-
-\begin_deeper
-\begin_layout Itemize
-Exemplo:
- descrever o tipo de solução;
- é um modelo matemático?
- é um algoritmo?
- é uma biblioteca computacional?
- é um software didático?
- é um software de engenharia?
-\end_layout
-
-\end_deeper
-\begin_layout Itemize
-Descreva o produto final esperado.
-\end_layout
-
-\begin_deeper
-\begin_layout Itemize
-Exemplo:
- o que é o produto final;
- o que ele faz;
- foco na solução a ser desenvolvida e não no problema de engenharia.
-\end_layout
-
-\end_deeper
-\begin_layout Section
-TRL pretendido 
-\end_layout
-
-\begin_layout Itemize
-TRL = 
-\end_layout
-
-\begin_deeper
-\begin_layout Itemize
-Veja o conceito de TRL e material da disciplina 
-\begin_inset CommandInset href
-LatexCommand href
-name "Introdução ao Projeto de Engenharia"
-target "https://sites.google.com/view/professorandreduartebueno/ensino/introdu%C3%A7%C3%A3o-ao-projeto-de-engenharia"
-literal "false"
+Descrição do desafio tecnológico
+\begin_inset CommandInset label
+LatexCommand label
+name "sec:Desafio"
 
 \end_inset
 
-.
-\end_layout
 
-\end_deeper
-\begin_layout Section
-CRL pretendido
-\end_layout
-
-\begin_layout Itemize
-CRL = 
-\end_layout
-
-\begin_deeper
-\begin_layout Itemize
-Veja o conceito de CRL e material da disciplina 
-\begin_inset CommandInset href
-LatexCommand href
-name "Introdução ao Projeto de Engenharia"
-target "https://sites.google.com/view/professorandreduartebueno/ensino/introdu%C3%A7%C3%A3o-ao-projeto-de-engenharia"
-literal "false"
-
-\end_inset
-
-.
-\end_layout
-
-\end_deeper
-\begin_layout Section
-Informações básicas complementares
-\end_layout
-
-\begin_layout Itemize
-Coloque aqui um conjunto de informações que podem ajudar no entendimento do escopo do problema científico/tecnológico e do produto desejado.
-\end_layout
-
-\begin_layout Itemize
-Pode incluir links para material externo e referências bibliográficas.
-\end_layout
-
-\begin_layout Itemize
-Para adicionar referências bibliográficas adicione os dados do livro/artigo no arquivo bibliografia.bib e inclua aqui a referência (menu ou ícon inserir citação).
-\end_layout
-
-\begin_layout Description
-Nota:
- No modelo disponibilizado no 
-\begin_inset CommandInset href
-LatexCommand href
-name "github"
-target "https://github.com/ldsc/LDSC-ProjetoEngenharia-2-Software-TituloProjeto-ModeloCompleto"
-literal "false"
-
-\end_inset
-
- temos dois diretórios para armazenar informações complementares.
- 
-\end_layout
-
-\begin_deeper
-\begin_layout Description
-MaterialAuxiliar:
- Material auxiliar ao projeto desenvolvido internamente.
-\end_layout
-
-\begin_deeper
-\begin_layout Description
-MaterialExterno:
- Material auxiliar ao projeto desenvolvido por terceiros (adicionar lista de referências na bibliografia e citar autores).
-\end_layout
-
-\end_deeper
-\end_deeper
-\begin_layout Section
-Prazo máximo para desenvolvimento da solução
-\end_layout
-
-\begin_layout Itemize
-Varia de 18 a 36 meses.
-\end_layout
-
-\begin_deeper
-\begin_layout Itemize
-O projeto de software é desenvolvido ao longo do 5/6 e 8 períodos do curso.
- Veja 
-\begin_inset CommandInset href
-LatexCommand href
-name "grade do curso"
-target "https://sites.google.com/view/professorandreduartebueno/ensino#h.2h95uxhiyblr"
-literal "false"
-
-\end_inset
-
-.
-\end_layout
-
-\begin_layout Itemize
-Se o projeto for estendido pode se transformar no TCC na forma de projeto de engenharia,
- nestes casos prever 6-12 meses a mais.
-\end_layout
-
-\begin_layout Description
-Nota:
- Note que é um projeto de longo prazo e que requer muita dedicação ao longo de todos os semestres envolvidos,
- não deixe para depois imaginando que terá condições de fazer "rápido¨,
- projetos de engenharia por definição são demorados.
 \end_layout
 
 \begin_layout Standard
-Segundo 
+Quando óleo chega a uma praia ou é encontrado num ambiente sem fonte conhecida, o laboratório compara a assinatura de biomarcadores desse óleo com a de óleos de origem conhecida, para indicar de onde ele veio. Essa comparação depende de reunir, num mesmo lugar, as propriedades de muitas amostras e os resultados dos seus cromatogramas de GC-FID e GC-MS 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Peters2005"
+literal "true"
+
+\end_inset
+
+.
 \end_layout
 
-\begin_layout Description
-Nota:
- Os modelos de software a serem desenvolvidos utilizam o paradigma da orientação a objetos,
- 
+\begin_layout Standard
+Hoje esses dados ficam em planilhas e em pastas do equipamento, e cada pesquisador mantém a sua cópia. Comparar um óleo novo com todo o acervo é um trabalho manual, sujeito a erro, e o acervo é difícil de compartilhar com outras instituições. O desafio é construir uma ferramenta que organize esses dados e faça a comparação de forma repetível.
+\end_layout
+
+\begin_layout Section
+Objetivo geral
+\begin_inset CommandInset label
+LatexCommand label
+name "sec:Objetivo"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Itemize
+Desenvolver um projeto de engenharia de software, com modelagem em UML e implementação em C++, de um banco de dados com interface gráfica que gerencie amostras de óleo, guarde o perfil de biomarcadores de cada uma e correlacione uma amostra nova com as já cadastradas.
+\end_layout
+
+\begin_layout Section
+Solução esperada: tipo
+\begin_inset CommandInset label
+LatexCommand label
+name "sec:Tipo"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Itemize
+Software de engenharia, aplicativo desktop para Windows e Linux.
+\end_layout
+
+\begin_layout Section
+Solução esperada: descrição
+\begin_inset CommandInset label
+LatexCommand label
+name "sec:Descricao"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Itemize
+Um aplicativo que guarda as amostras num banco SQLite portátil, mostra e filtra o acervo, compara amostras, faz estatística e classificação, calcula razões diagnósticas por fórmulas editáveis e correlaciona uma amostra nova com o banco pelo desvio padrão relativo dos biomarcadores.
+\end_layout
+
+\begin_layout Itemize
+O aplicativo exporta e importa o banco, gera relatórios, mostra a origem das amostras num mapa e vem com instaladores e manuais do usuário e do desenvolvedor.
+\end_layout
+
+\begin_layout Section
+TRL pretendido
+\begin_inset CommandInset label
+LatexCommand label
+name "sec:TRL"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Itemize
+TRL 6: protótipo demonstrado em ambiente relevante. O programa é testado com dados reais do laboratório, mas ainda não passou por uso continuado na rotina.
+\end_layout
+
+\begin_layout Section
+CRL pretendido
+\begin_inset CommandInset label
+LatexCommand label
+name "sec:CRL"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Itemize
+CRL 1: uso interno, sem plano comercial.
+\end_layout
+
+\begin_layout Section
+Informações básicas complementares
+\begin_inset CommandInset label
+LatexCommand label
+name "sec:Info"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Itemize
+O banco traz uma biblioteca de 118 óleos de referência do guia de biomarcadores de Peters, Walters e Moldowan 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Peters2005"
+literal "true"
+
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Os dados das análises do laboratório não fazem parte do repositório. Só o programa é publicado.
+\end_layout
+
+\begin_layout Section
+Prazo máximo para desenvolvimento da solução
+\begin_inset CommandInset label
+LatexCommand label
+name "sec:Prazo"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Itemize
+Cinco meses, de agosto a dezembro de 2026, dentro da disciplina.
+\end_layout
+
+\begin_layout Standard
+Os modelos de software usam o paradigma da orientação a objetos 
 \begin_inset CommandInset citation
 LatexCommand cite
 key "prog-UML-blaha,prog-UML-Rumbaugh,adb-prog-livroCpp"
-literal "false"
+literal "true"
 
 \end_inset
 
-,
- e a linguagem de programação C++ em função do baixo consumo de memória e alto desempenho.
+ e a linguagem C++, pelo baixo consumo de memória e pelo desempenho.
 \end_layout
 
-\end_deeper
 \begin_layout Section
 Referências bibliográficas complementares
-\end_layout
-
-\begin_layout Itemize
-Entre as referências utilizadas podemos citar:
-\end_layout
-
-\begin_deeper
-\begin_layout Itemize
-UML:
- 
-\begin_inset CommandInset citation
-LatexCommand cite
-key "prog-UML-MartimFowler,prog-UML-Rumbaugh,prog-UML-blaha,prog-UML-Sonerville"
-literal "false"
+\begin_inset CommandInset label
+LatexCommand label
+name "sec:Refs"
 
 \end_inset
 
-.
+
 \end_layout
 
-\begin_layout Itemize
-Projetos:
- 
+\begin_layout Standard
+UML: 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "prog-UML-blaha,prog-UML-Rumbaugh"
+literal "true"
+
+\end_inset
+
+. Projetos: 
 \begin_inset CommandInset citation
 LatexCommand cite
 key "projetos-introducao,projetos-pmi,projetos-projetoeletrico1,projetos-Woiler"
-literal "false"
+literal "true"
 
 \end_inset
 
-.
-\end_layout
-
-\begin_layout Itemize
-Gestão de Projetos:
- 
+. Gestão de projetos: 
 \begin_inset CommandInset citation
 LatexCommand cite
 key "projetos-Abrantes,projetos-gestao,projetos-Heldman,projetos-Menezes,projetos-Pahl,projetos-Valeriano,projetos-Rosa"
-literal "false"
+literal "true"
 
 \end_inset
 
-.
-\end_layout
-
-\begin_layout Itemize
-Produtos:
- 
+. C++: 
 \begin_inset CommandInset citation
 LatexCommand cite
-key "projetos-Abrantes"
-literal "false"
+key "adb-prog-livroCpp"
+literal "true"
+
+\end_inset
+
+. Geoquímica: 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Peters2005"
+literal "true"
 
 \end_inset
 
 .
 \end_layout
 
-\end_deeper
 \end_body
 \end_document
