@@ -145,298 +145,102 @@ space - Introdução}
 \end_layout
 
 \begin_layout Standard
-\begin_inset Note Note
-status open
-
-\begin_layout Plain Layout
-mantenha esta seção como esta,
- não modifique
-\end_layout
-
-\end_inset
-
-Segundo o CREA/CONFEA um dos quesitos fundamentais que diferenciam a atuação de um tecnólogo da atuação de um engenheiro é a capacidade de desenvolver um projeto de engenharia;
- Neste trabalho,
- apresenta-se a pré-proposta de um projeto em engenharia de software aplicado a solução de um problema específico da engenharia de petróleo.
- 
+O projeto de engenharia é uma das atividades que separam o engenheiro do tecnólogo, segundo o CREA/CONFEA. Este trabalho apresenta a pré-proposta de um projeto de engenharia de software aplicado à geoquímica forense do petróleo.
 \end_layout
 
 \begin_layout Standard
-Apresenta-se aqui a proposta de desenvolvimento do software XX_nome_XX.
- Um software aplicado a engenharia de petróleo e que visa ...descrever.
- em um parágrafo super resumido..
-\end_layout
-
-\begin_layout Itemize
-O primeiro parágrafo pode ser um super resumo da proposta de projeto.
- A ideia é fazer um resumo do resumo.
- Foque no problema que pretende resolver e não em como irá resolvê-lo!
-\end_layout
-
-\begin_layout Itemize
-PS:
- Observe que ESTE MODELO TEM TEXTOS EXPLICATIVOS QUE DEVEM SER ELIMINADOS DA VERSÃO FINAL.
- O OBJETIVO DE COLOCAR AS EXPLICAÇÕES É FACILITAR O ENTENDIMENTO DO QUE DEVE ENTRAR EM CADA SEÇÃO.
+O software proposto, chamado GeoForense (nome técnico BDLGQF, Banco de Dados do Laboratório de Geoquímica Forense), cadastra amostras de óleo, guarda os cromatogramas e os biomarcadores de cada uma, compara amostras entre si e indica a provável origem de um óleo derramado. O problema que ele resolve é a dispersão dos dados do laboratório em planilhas e pastas, que dificulta comparar um derrame novo com os óleos já analisados.
 \end_layout
 
 \begin_layout Section
 Identificação da Proposta
+\begin_inset CommandInset label
+LatexCommand label
+name "sec:Identificação"
+
+\end_inset
+
+
 \end_layout
 
-\begin_layout Subsubsection
-Tipo de investimento /divulgação:
- 
+\begin_layout Standard
+
+\series bold
+Tipo de investimento/divulgação:
+\series default
+ projeto de pesquisa e desenvolvimento, desenvolvimento de software (Versão 2 da metodologia).
 \end_layout
 
-\begin_layout Itemize
-PROJETO DE PESQUISA E DESENVOLVIMENTO / DESENVOLVIMENTO DE SOFTWARE - Versão 2 
-\end_layout
+\begin_layout Standard
 
-\begin_layout Subsubsection
+\series bold
 Coordenador:
-\begin_inset Note Note
-status open
-
-\begin_layout Plain Layout
-Gestão das partes relacionadas às disciplinas e apoio em dúvidas de programação.
+\series default
+ André Duarte Bueno.
 \end_layout
 
-\end_inset
+\begin_layout Standard
 
- 
-\end_layout
-
-\begin_layout Itemize
-André Duarte Bueno 
-\end_layout
-
-\begin_layout Subsubsection
-Gerência técnica:
- 
-\begin_inset Note Note
-status open
-
-\begin_layout Plain Layout
-Nota:
- caso o projeto tenha algum tipo de vínculo com empresa ou instituição externa (como um projeto de extensão),
- coloque aqui o nome da empresa e do engenheiro que irá acompanhar o projeto.
- Caso o acompanhamento venha a ser feito por outro professor da UENF coloque aqui o nome do professor e seu laboratório/setor.
-\end_layout
-
-\begin_layout Plain Layout
-Nota:
- A gerência técnica é responsável pelo apoio técnico,
- responsável pela parte de equações e modelos da área em que o software será desenvolvido.
- 
-\end_layout
-
-\begin_layout Plain Layout
-Por exemplo,
- se o software é da área de reservatório a gerência técnica será de um professor de reservatório ou gerente de empresa que atua na área e tem o conhecimento técnico para auxiliar no esclarecimento de dúvidas.
-\end_layout
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Itemize
-Nome Empresa/Instituição:
-\end_layout
-
-\begin_layout Itemize
-Nome Gerente
-\begin_inset Note Note
-status open
-
-\begin_layout Plain Layout
-pode ser um professor(a)
-\end_layout
-
-\end_inset
-
-:
- 
-\end_layout
-
-\begin_layout Itemize
-E-mail:
-\begin_inset Note Note
-status open
-
-\begin_layout Plain Layout
-coloque o email da empresa;
- institucional
-\end_layout
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Itemize
-Telefone:
-\begin_inset Note Note
-status open
-
-\begin_layout Plain Layout
-celular
-\end_layout
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Subsubsection
+\series bold
 Equipe:
+\series default
+ Igor Benjamin de Souza (igorsouza@lenep.uenf.br).
 \end_layout
 
-\begin_layout Itemize
-Nome (gerente-equipe) [email/telefone]
-\begin_inset Note Note
-status open
+\begin_layout Standard
 
-\begin_layout Plain Layout
-o gerente da equipe é o aluno que faz a comunicação da equipe com a gerência técnica e coordenação.
- Todos se comunicam,
- mas o projeto deve ter um canal principal de comunicação.
+\series bold
+Orientação:
+\series default
+ Dr. Laércio Lopes Martins (orientador) e Profª Drª Georgiana Feitosa da Cruz (coorientadora), chefes do Laboratório de Geoquímica Forense do LENEP.
 \end_layout
 
-\end_inset
+\begin_layout Standard
 
-
+\series bold
+Vínculo institucional:
+\series default
+ Universidade Estadual do Norte Fluminense Darcy Ribeiro (UENF), Centro de Ciência e Tecnologia (CCT), Laboratório de Engenharia e Exploração de Petróleo (LENEP), Setor de Modelagem Matemática Computacional.
 \end_layout
 
-\begin_layout Itemize
-Nome [email/telefone] 
-\begin_inset Note Note
-status open
+\begin_layout Standard
 
-\begin_layout Plain Layout
-membros da equipe (até 3 pessoas)
-\end_layout
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Subsubsection
-Vínculo institucional do processo:
- 
-\end_layout
-
-\begin_layout Itemize
-UNIVERSIDADE ESTADUAL DO NORTE FLUMINENSE DARCY RIBEIRO/UENF
-\end_layout
-
-\begin_layout Itemize
-CENTRO DE CIÊNCIA E TECNOLOGIA - CCT
-\end_layout
-
-\begin_layout Itemize
-DEPARTAMENTO DE ENGENHARIA DE PETRÓLEO - LENEP
-\end_layout
-
-\begin_layout Itemize
-SETOR DE MODELAGEM MATEMÁTICA COMPUTACIONAL
-\begin_inset Note Note
-status open
-
-\begin_layout Plain Layout
-ADICIONE O Nome dos demais setores envolvidos
-\end_layout
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Subsubsection
+\series bold
 Duração:
- 
+\series default
+ 5 meses de construção (agosto a dezembro de 2026), na disciplina Programação Prática.
 \end_layout
 
-\begin_layout Itemize
-18-24 mês(es) 
-\begin_inset Note Note
-status open
+\begin_layout Standard
 
-\begin_layout Plain Layout
-Considere 3 semestres(5/6/7) ou 4 semestres.
-\end_layout
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Subsubsection
-Data de submissão:
- 
-\end_layout
-
-\begin_layout Itemize
-Coloque aqui a data de entrega do pré-projeto ao professor coordenador
-\end_layout
-
-\begin_layout Subsubsection
+\series bold
 Número da proposta:
- 
+\series default
+ a ser atribuído pelo professor coordenador.
 \end_layout
 
-\begin_layout Itemize
-LDSC-2023-1-P50
-\begin_inset Note Note
-status open
+\begin_layout Standard
 
-\begin_layout Plain Layout
-Numero informado pelo professor,
- leva em conta o número de projetos desenvolvidos no LDSC,
- ano e semestre
-\end_layout
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Subsubsection
+\series bold
 Tipo de instrumento contratual:
- 
+\series default
+ trabalho de disciplina.
 \end_layout
 
-\begin_layout Itemize
-Trabalho de disciplina
-\begin_inset Note Note
-status open
+\begin_layout Standard
 
-\begin_layout Plain Layout
-ex:
- Termo de Cooperação / Convênio
-\end_layout
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Subsubsection
+\series bold
 Título do projeto:
+\series default
+ GeoForense (BDLGQF): banco de dados do Laboratório de Geoquímica Forense para cadastro, comparação e correlação de amostras de óleo.
 \end_layout
 
-\begin_layout Itemize
-"Título do projeto aqui"
-\end_layout
+\begin_layout Standard
 
-\begin_layout Subsubsection
+\series bold
 Palavras-chave:
- 
-\end_layout
-
-\begin_layout Itemize
-...coloque aqui lista de palavras chaves - até 5...
+\series default
+ geoquímica forense, engenharia de petróleo, banco de dados, biomarcadores, correlação óleo-óleo.
 \end_layout
 
 \begin_layout Section
@@ -450,18 +254,12 @@ name "sec:Resumo"
 
 \end_layout
 
-\begin_layout Itemize
-Limite de 500 palavras,
- então seja bem direto!
-\end_layout
-
-\begin_layout Itemize
-Escreva no final,
- depois de escrever todo o resto.
+\begin_layout Standard
+Este trabalho propõe um programa de computador em C++ com Qt para o Laboratório de Geoquímica Forense do LENEP/UENF. O programa mantém um banco de dados relacional de amostras de óleo, com suas propriedades geológicas e físico-químicas, e oferece consulta com filtros, comparação entre amostras, estatística, classificação definida pelo usuário e relatórios. Cada amostra tem um perfil geoquímico, com os compostos e biomarcadores lidos nos cromatogramas de GC-FID e GC-MS e as razões diagnósticas calculadas a partir deles. A correlação de uma amostra nova com as demais usa o desvio padrão relativo dos biomarcadores escolhidos pelo usuário. O banco é um arquivo único, que pode ser exportado e importado para troca de dados entre laboratórios.
 \end_layout
 
 \begin_layout Section
-Escopo do Problema 
+Escopo do Problema
 \begin_inset CommandInset label
 LatexCommand label
 name "sec:Escopo-do-Problema"
@@ -471,17 +269,16 @@ name "sec:Escopo-do-Problema"
 
 \end_layout
 
-\begin_layout Itemize
-Definir o escopo do projeto de engenharia,
- a ideia geral do software,
- acentuar sua importância,
- usos e aplicações em engenharia [de petróleo].
+\begin_layout Standard
+Uma amostra de óleo é descrita por muitas propriedades: país e bacia de origem, formação, tipo (óleo cru, derramado, combustível), estado de conservação (fresco ou biodegradado), ano, profundidade e grau API. No laboratório essas amostras são usadas por vários pesquisadores e alunos, inclusive de outras instituições. Hoje os dados ficam em planilhas e em pastas de arquivos do equipamento, e cada pessoa guarda a sua cópia.
 \end_layout
 
-\begin_layout Itemize
-Delimitar o assunto.
- Situá-lo no tempo e no espaço.
- Situá-lo em relação a outros softwares.
+\begin_layout Standard
+A geoquímica forense compara a assinatura de biomarcadores de um óleo derramado com a de óleos de origem conhecida. Essa comparação exige reunir, num mesmo lugar, os dados de muitas amostras e de seus cromatogramas. Um banco de dados com interface gráfica resolve essa parte do trabalho e deixa a interpretação com o pesquisador.
+\end_layout
+
+\begin_layout Standard
+O GeoForense atende a um laboratório e não substitui os programas dos equipamentos de cromatografia. Ele recebe os resultados já integrados e organiza os dados. O trabalho se diferencia de planilhas por guardar o perfil de biomarcadores de cada amostra e comparar automaticamente uma amostra nova com todo o banco.
 \end_layout
 
 \begin_layout Section
@@ -496,80 +293,102 @@ name "sec:Objetivos"
 \end_layout
 
 \begin_layout Standard
-Os objetivos deste projeto de engenharia são:
+Os objetivos deste projeto de engenharia são os seguintes.
 \end_layout
 
 \begin_layout Itemize
+
+\series bold
 Objetivo geral:
-\begin_inset Separator latexpar
-\end_inset
-
-
-\end_layout
-
-\begin_deeper
-\begin_layout Itemize
-Descreva aqui o objetivo geral do projeto de engenharia,
- incluindo vínculos com engenharia de petróleo e com modelagem matemática computacional (ideia de lógica,
- algoritmos,...).
+\series default
+ desenvolver um banco de dados com interface gráfica para o Laboratório de Geoquímica Forense do LENEP, que gerencie as informações de amostras de óleo e apoie a correlação óleo-óleo.
 \end_layout
 
 \begin_layout Itemize
-Desenvolver um projeto de engenharia de software para ...[.....descrever de forma clara,
- direta,
- objetiva,
- o objetivo geral do software].
-\end_layout
 
-\end_deeper
-\begin_layout Itemize
+\series bold
 Objetivos específicos:
-\begin_inset Separator latexpar
-\end_inset
-
+\series default
 
 \end_layout
 
 \begin_deeper
 \begin_layout Itemize
-Modelar física e matematicamente o problema.
-\end_layout
-
-\begin_layout Itemize
-Modelagem estática do software (diagramas de caso de uso,
- de pacotes,
- de classes).
-\end_layout
-
-\begin_layout Itemize
-Modelagem dinâmica do software (desenvolver algoritmos e diagramas exemplificando os fluxos de processamento).
-\end_layout
-
-\begin_layout Itemize
-Calcular XXX[.....descrever de forma clara,
- direta,
- objetiva,
- cada objetivo específico,
- cada parte do software].
-\end_layout
-
-\begin_layout Itemize
-Calcular XXX[.....descrever de forma clara,
- direta,
- objetiva,
- cada objetivo específico,
- cada parte do software].
-\end_layout
-
-\begin_layout Itemize
-Simular (realizar simulações para teste do software desenvolvido).
-\end_layout
-
-\begin_layout Itemize
-Implementar manual simplificado de uso do software.
+Modelar o problema e o software (casos de uso, pacotes, classes e diagramas dinâmicos em UML).
 \end_layout
 
 \end_deeper
+
+\begin_deeper
+\begin_layout Itemize
+Cadastrar amostras com suas propriedades geológicas e físico-químicas e consultá-las com filtros.
+\end_layout
+
+\end_deeper
+
+\begin_deeper
+\begin_layout Itemize
+Comparar duas ou mais amostras e analisar estatisticamente o conjunto cadastrado.
+\end_layout
+
+\end_deeper
+
+\begin_deeper
+\begin_layout Itemize
+Classificar as amostras segundo critérios definidos pelo usuário.
+\end_layout
+
+\end_deeper
+
+\begin_deeper
+\begin_layout Itemize
+Gerar relatórios a partir dos dados armazenados.
+\end_layout
+
+\end_deeper
+
+\begin_deeper
+\begin_layout Itemize
+Exportar e importar o banco completo em um arquivo portátil.
+\end_layout
+
+\end_deeper
+
+\begin_deeper
+\begin_layout Itemize
+Mostrar num mapa a origem das amostras, também sem conexão com a internet.
+\end_layout
+
+\end_deeper
+
+\begin_deeper
+\begin_layout Itemize
+Registrar o perfil geoquímico de cada amostra (compostos e biomarcadores de GC-FID e GC-MS, com abundâncias) e calcular razões diagnósticas.
+\end_layout
+
+\end_deeper
+
+\begin_deeper
+\begin_layout Itemize
+Correlacionar uma amostra nova com as demais pelo desvio padrão relativo de biomarcadores escolhidos pelo usuário.
+\end_layout
+
+\end_deeper
+
+\begin_deeper
+\begin_layout Itemize
+Separar a camada de persistência das camadas de negócio e de interface.
+\end_layout
+
+\end_deeper
+
+\begin_deeper
+\begin_layout Itemize
+Testar o software e escrever os manuais do usuário e do desenvolvedor.
+\end_layout
+
+\end_deeper
+
 \begin_layout Section
 Metodologia
 \begin_inset CommandInset label
@@ -585,17 +404,24 @@ name "sec:Metodologia"
 A Figura 
 \begin_inset CommandInset ref
 LatexCommand ref
-reference "fig:Metodologia utilizada no desenvolvimento do sistema 1: Desafio, pré-projeto e projeto"
-nolink "false"
+reference "fig:Metodologia1"
 
 \end_inset
 
- apresenta a metodologia a ser utilizada no desenvolvimento do sistema.
- Parte inicial,
- definição do desafio tecnológico,
- pré-projeto e projeto.
+ mostra a parte inicial da metodologia usada no desenvolvimento, que vai da definição do desafio ao projeto. A Figura 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "fig:Metodologia2"
+
+\end_inset
+
+ mostra a parte de análise, implementação e entrega.
+\end_layout
+
+\begin_layout Standard
+\align center
 \begin_inset Float figure
-placement document
+placement H
 alignment document
 wide false
 sideways false
@@ -604,10 +430,9 @@ status open
 \begin_layout Plain Layout
 \align center
 \begin_inset Graphics
-	filename /home/bueno/Documentos/workdir/ProjetoEngenharia-SoftwareAnaliseEncrustacaoAmostrasSalmouras/imagens/ProjetoEngenharia-Etapas-Geral-portrait-1.png
-	lyxscale 50
-	width 100text%
-	special height=0.8\textheight
+	filename ../../imagens/ProjetoEngenharia-Etapas-Geral-portrait-1.png
+	width 8cm
+	keepAspectRatio
 
 \end_inset
 
@@ -618,12 +443,10 @@ status open
 \begin_inset Caption Standard
 
 \begin_layout Plain Layout
-Metodologia utilizada no desenvolvimento do sistema 1:
- Desafio,
- pré-projeto e projeto
+Metodologia do desenvolvimento, parte 1: desafio, pré-projeto e projeto.
 \begin_inset CommandInset label
 LatexCommand label
-name "fig:Metodologia utilizada no desenvolvimento do sistema 1: Desafio, pré-projeto e projeto"
+name "fig:Metodologia1"
 
 \end_inset
 
@@ -641,22 +464,9 @@ name "fig:Metodologia utilizada no desenvolvimento do sistema 1: Desafio, pré-p
 \end_layout
 
 \begin_layout Standard
-A Figura 
-\begin_inset CommandInset ref
-LatexCommand ref
-reference "fig:Metodologia utilizada no desenvolvimento do sistema 2: Análise, Implementação e Entrega"
-nolink "false"
-
-\end_inset
-
- apresenta a metodologia a ser utilizada no desenvolvimento do sistema.
- Parte de análise,
- implementação (planejamento detalhes,
- implementação,
- testes,
- documentação) e entrega.
+\align center
 \begin_inset Float figure
-placement document
+placement H
 alignment document
 wide false
 sideways false
@@ -665,10 +475,9 @@ status open
 \begin_layout Plain Layout
 \align center
 \begin_inset Graphics
-	filename /home/bueno/Documentos/workdir/ProjetoEngenharia-SoftwareAnaliseEncrustacaoAmostrasSalmouras/imagens/ProjetoEngenharia-Etapas-Geral-portrait-2.png
-	lyxscale 50
-	width 100text%
-	special height=0.8\textheight
+	filename ../../imagens/ProjetoEngenharia-Etapas-Geral-portrait-2.png
+	width 8cm
+	keepAspectRatio
 
 \end_inset
 
@@ -679,12 +488,10 @@ status open
 \begin_inset Caption Standard
 
 \begin_layout Plain Layout
-Metodologia utilizada no desenvolvimento do sistema 2:
- Análise,
- Implementação e Entrega 
+Metodologia do desenvolvimento, parte 2: análise, implementação e entrega.
 \begin_inset CommandInset label
 LatexCommand label
-name "fig:Metodologia utilizada no desenvolvimento do sistema 2: Análise, Implementação e Entrega"
+name "fig:Metodologia2"
 
 \end_inset
 
@@ -699,6 +506,14 @@ name "fig:Metodologia utilizada no desenvolvimento do sistema 2: Análise, Imple
 \end_inset
 
 
+\end_layout
+
+\begin_layout Standard
+O software segue o paradigma da orientação a objetos e é organizado em camadas. O pacote Óleo guarda a entidade de domínio e os serviços de cadastro e de perfil geoquímico. O pacote Persistência acessa o banco SQLite. O pacote Análise reúne comparação, estatística, classificação e correlação. O pacote Relatório gera as exportações. A interface, feita com Qt Widgets, usa apenas os serviços e nunca acessa o banco diretamente.
+\end_layout
+
+\begin_layout Standard
+A construção é incremental. Primeiro vem o núcleo do domínio, depois uma fatia vertical mínima (interface, serviço, repositório e banco) funcionando de ponta a ponta, e só então os serviços de análise, os relatórios e o perfil geoquímico. Cada classe é compilada e testada antes da seguinte. O repositório no GitHub compila o programa a cada envio, em Linux e em Windows, para saber cedo se algo quebrou.
 \end_layout
 
 \begin_layout Section
@@ -712,82 +527,53 @@ name "sec:Informações-Adicionais-Específicas"
 
 \end_layout
 
-\begin_layout Itemize
-Coloque aqui informações adicionais,
- importantes,
- relevantes e que não se encaixaram nos demais tópicos deste documento.
-\end_layout
-
-\begin_layout Itemize
-Entre as referências utilizadas podemos em sala de aula podemos citar:
-\end_layout
-
-\begin_deeper
-\begin_layout Itemize
-UML:
- 
+\begin_layout Standard
+O referencial usado na disciplina é o seguinte. UML: 
 \begin_inset CommandInset citation
 LatexCommand cite
 key "prog-UML-blaha,prog-UML-Rumbaugh"
-literal "false"
+literal "true"
 
 \end_inset
 
-.
-\end_layout
-
-\begin_layout Itemize
-Projetos:
- 
+. Projetos: 
 \begin_inset CommandInset citation
 LatexCommand cite
 key "projetos-introducao,projetos-pmi,projetos-projetoeletrico1,projetos-Woiler"
-literal "false"
+literal "true"
 
 \end_inset
 
-.
-\end_layout
-
-\begin_layout Itemize
-Gestão de Projetos:
- 
+. Gestão de projetos: 
 \begin_inset CommandInset citation
 LatexCommand cite
 key "projetos-Abrantes,projetos-gestao,projetos-Heldman,projetos-Menezes,projetos-Pahl,projetos-Valeriano,projetos-Rosa"
-literal "false"
+literal "true"
 
 \end_inset
 
-
-\end_layout
-
-\begin_layout Itemize
-Produtos:
- 
+. C++: 
 \begin_inset CommandInset citation
 LatexCommand cite
-key "projetos-Abrantes"
-literal "false"
+key "adb-prog-livroCpp"
+literal "true"
 
 \end_inset
 
 .
 \end_layout
 
-\begin_layout Itemize
-C++:
- 
+\begin_layout Standard
+Para a interpretação geoquímica, a referência é o guia de biomarcadores de Peters, Walters e Moldowan 
 \begin_inset CommandInset citation
 LatexCommand cite
-key "adb-prog-livroCpp"
-literal "false"
+key "Peters2005"
+literal "true"
 
 \end_inset
 
-
+, de onde vêm os óleos de referência do banco.
 \end_layout
 
-\end_deeper
 \end_body
 \end_document
