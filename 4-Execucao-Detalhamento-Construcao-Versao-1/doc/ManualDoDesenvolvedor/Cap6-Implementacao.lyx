@@ -113,7 +113,7 @@ Pacote Óleo
 \end_layout
 
 \begin_layout Standard
-O pacote Óleo reúne a entidade de domínio (Oil) e o serviço responsável por seu ciclo de vida (OilService — cadastro, cache, consulta e notificação de mudanças via o sinal oilsChanged(), usado por toda a interface pra manter as abas sincronizadas sem precisar de reinício, ver Capítulo 4). A seguir, a declaração completa de Oil e a consulta com filtros de OilService.
+O pacote Óleo reúne a entidade de domínio (Oil) e o serviço responsável por seu ciclo de vida (OilService — cadastro, cache, consulta e notificação de mudanças via o sinal oilsChanged(), usado por toda a interface para manter as abas sincronizadas sem precisar de reinício, ver Capítulo 4). A seguir, a declaração completa de Oil e a consulta com filtros de OilService.
 \end_layout
 
 \begin_layout Standard

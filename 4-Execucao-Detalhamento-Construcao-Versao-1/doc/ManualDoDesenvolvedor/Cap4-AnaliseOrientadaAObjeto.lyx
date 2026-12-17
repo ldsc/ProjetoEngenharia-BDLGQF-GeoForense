@@ -859,7 +859,7 @@ Classe PcaService: representa o serviço responsável por realizar a Análise de
 \end_layout
 
 \begin_layout Itemize
-método commonRatios(oilIds): razões (fórmulas) em comum entre TODAS as amostras informadas, ordem alfabética - usado pela tela (Fase 10, MultivariateAnalysisWidget) pra popular a lista de checkboxes de razões conforme a seleção de amostras muda, sem duplicar a interseção aqui.
+método commonRatios(oilIds): razões (fórmulas) em comum entre TODAS as amostras informadas, ordem alfabética - usado pela tela (Fase 10, MultivariateAnalysisWidget) para popular a lista de checkboxes de razões conforme a seleção de amostras muda, sem duplicar a interseção aqui.
 \end_layout
 
 \begin_layout Itemize
@@ -895,7 +895,7 @@ método commonRatios(oilIds): razões em comum entre TODAS as amostras informada
 \end_layout
 
 \begin_layout Itemize
-método computeClusters(oilIds, preferredRatios, method): distância euclidiana entre cada par de amostras na matriz padronizada, seguida da ligação escolhida (method, padrão WardD2) - devolve a estrutura de fusão COMPLETA (todos os passos, não só o corte final), usada pra desenhar o dendrograma (DendrogramView, sub-aba "Dendrograma" da aba "Análise Multivariada").
+método computeClusters(oilIds, preferredRatios, method): distância euclidiana entre cada par de amostras na matriz padronizada, seguida da ligação escolhida (method, padrão WardD2) - devolve a estrutura de fusão COMPLETA (todos os passos, não só o corte final), usada para desenhar o dendrograma (DendrogramView, sub-aba "Dendrograma" da aba "Análise Multivariada").
 \end_layout
 
 \begin_layout Itemize

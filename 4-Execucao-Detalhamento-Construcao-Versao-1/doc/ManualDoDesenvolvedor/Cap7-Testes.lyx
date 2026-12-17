@@ -109,7 +109,7 @@ A validação do sistema foi feita de duas formas, em momentos diferentes do pro
 \end_layout
 
 \begin_layout Standard
-A escolha por testes descartáveis nas primeiras fases foi deliberada: o modelo de domínio ainda mudava entre sessões (classes novas, schema ajustado), e testes descartáveis acompanhavam esse ritmo sem o custo de manter uma suíte sincronizada a cada mudança. Mais importante — usar dado real em vez de mocks revelou problemas que um teste isolado não revelaria: o caso mais direto está na Seção 7.5, em que a busca de correlação só quebrava contra as 20 amostras de referência de verdade, nunca contra dado sintético fabricado pra "passar". As Seções 7.1 a 7.6 documentam seis desses episódios como estudos de caso — não é uma lista exaustiva de tudo que foi validado no projeto, só uma amostra representativa da prática, incluindo casos em que o teste não encontrou problema nenhum (Seção 7.1) e casos em que encontrou e corrigiu um bug real (Seções 7.3 e 7.5).
+A escolha por testes descartáveis nas primeiras fases foi deliberada: o modelo de domínio ainda mudava entre sessões (classes novas, schema ajustado), e testes descartáveis acompanhavam esse ritmo sem o custo de manter uma suíte sincronizada a cada mudança. Mais importante — usar dado real em vez de mocks revelou problemas que um teste isolado não revelaria: o caso mais direto está na Seção 7.5, em que a busca de correlação só quebrava contra as 20 amostras de referência de verdade, nunca contra dado sintético fabricado para "passar". As Seções 7.1 a 7.6 documentam seis desses episódios como estudos de caso — não é uma lista exaustiva de tudo que foi validado no projeto, só uma amostra representativa da prática, incluindo casos em que o teste não encontrou problema nenhum (Seção 7.1) e casos em que encontrou e corrigiu um bug real (Seções 7.3 e 7.5).
 \end_layout
 
 \begin_layout Section
@@ -341,7 +341,7 @@ return true;
 \end_layout
 
 \begin_layout Standard
-Um bug real de inicialização: QTextDocument::print()/QPrinter exigem QApplication — QCoreApplication não basta, resultando em segfault na inicialização de fontes mesmo exportando pra arquivo sem nenhuma janela aberta. Não afeta a MainWindow (já usa QApplication), mas vale registrar pra quem chamar essas funções de um contexto CLI/teste — documentado no checklist técnico do Planejamento.md.
+Um bug real de inicialização: QTextDocument::print()/QPrinter exigem QApplication — QCoreApplication não basta, resultando em segfault na inicialização de fontes mesmo exportando para arquivo sem nenhuma janela aberta. Não afeta a MainWindow (já usa QApplication), mas vale registrar para quem chamar essas funções de um contexto CLI/teste — documentado no checklist técnico do Planejamento.md.
 \end_layout
 
 \begin_layout Standard
@@ -437,7 +437,7 @@ run: cmake --build build
 \end_layout
 
 \begin_layout Standard
-Primeiro erro: "could not find any instance of Visual Studio" com o gerador -G "Visual Studio 17 2022" — trocado pelo gerador Ninja (mais confiável nesse cenário), com setup do ambiente MSVC via ilammy/msvc-dev-cmd. Segundo erro, numa sessão posterior: "stdext: identifier not found" em qvarlengtharray.h ao compilar ClassificationService.cpp — Qt 6.5.3 era velho demais pro MSVC atual do runner (removeu um recurso legado que aquele Qt ainda usava); resolvido só atualizando pra Qt 6.7.3.
+Primeiro erro: "could not find any instance of Visual Studio" com o gerador -G "Visual Studio 17 2022" — trocado pelo gerador Ninja (mais confiável nesse cenário), com setup do ambiente MSVC via ilammy/msvc-dev-cmd. Segundo erro, numa sessão posterior: "stdext: identifier not found" em qvarlengtharray.h ao compilar ClassificationService.cpp — Qt 6.5.3 era velho demais pro MSVC atual do runner (removeu um recurso legado que aquele Qt ainda usava); resolvido só atualizando para Qt 6.7.3.
 \end_layout
 
 \begin_layout Standard
@@ -517,7 +517,7 @@ return value;
 \end_layout
 
 \begin_layout Standard
-Um bug real: valueForRatio() só chamava calculateRatio() (recalcula a partir de composto), nunca verificava GeochemistryService::getRatios() primeiro. Resultado sem o fix: 0 candidatas em qualquer busca por razão contra as 20 amostras reais — nenhuma tinha composto cadastrado pra recalcular. Com o fix (getRatios() primeiro, calculateRatio() só como recurso), a busca passou a devolver as 19 candidatas esperadas, ordenadas corretamente, e uma amostra real sem nenhum composto (Iran (1)) apareceu no resultado sem nenhum biomarcador excluído — prova direta de que a razão registrada estava sendo encontrada e usada.
+Um bug real: valueForRatio() só chamava calculateRatio() (recalcula a partir de composto), nunca verificava GeochemistryService::getRatios() primeiro. Resultado sem o fix: 0 candidatas em qualquer busca por razão contra as 20 amostras reais — nenhuma tinha composto cadastrado para recalcular. Com o fix (getRatios() primeiro, calculateRatio() só como recurso), a busca passou a devolver as 19 candidatas esperadas, ordenadas corretamente, e uma amostra real sem nenhum composto (Iran (1)) apareceu no resultado sem nenhum biomarcador excluído — prova direta de que a razão registrada estava sendo encontrada e usada.
 \end_layout
 
 \begin_layout Standard
@@ -529,7 +529,7 @@ Escaping e fonte do Capítulo 6 desta monografia
 \end_layout
 
 \begin_layout Standard
-O último episódio é a validação do próprio Capítulo 6, quando a monografia ainda era um documento .docx (ela foi depois migrada para LyX, e o Capítulo 6 passou a inserir o código diretamente dos arquivos do repositório com \lstinputlisting, o que eliminou o problema descrito aqui) — escrito diretamente no XML do .docx (sem python-docx disponível no ambiente), com todo texto de código passando por escape() (&, <, > — o C++ usa os três o tempo todo em templates como QVector<std::shared_ptr<Oil>>). A validação comparou o texto extraído do documento antes/depois (só as linhas novas deveriam mudar) e renderizou o resultado inteiro em PDF via LibreOffice headless pra conferência visual.
+O último episódio é a validação do próprio Capítulo 6, quando a monografia ainda era um documento .docx (ela foi depois migrada para LyX, e o Capítulo 6 passou a inserir o código diretamente dos arquivos do repositório com \lstinputlisting, o que eliminou o problema descrito aqui) — escrito diretamente no XML do .docx (sem python-docx disponível no ambiente), com todo texto de código passando por escape() (&, <, > — o C++ usa os três o tempo todo em templates como QVector<std::shared_ptr<Oil>>). A validação comparou o texto extraído do documento antes/depois (só as linhas novas deveriam mudar) e renderizou o resultado inteiro em PDF via LibreOffice headless para conferência visual.
 \end_layout
 
 \begin_layout Standard

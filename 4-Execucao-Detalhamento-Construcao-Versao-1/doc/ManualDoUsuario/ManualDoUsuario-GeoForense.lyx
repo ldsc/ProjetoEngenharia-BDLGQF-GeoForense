@@ -113,7 +113,7 @@ Manual do Usuário
 \end_layout
 
 \begin_layout Standard
-Este manual apresenta o GeoForense para quem usa o programa no laboratório, com capturas de tela do programa em execução, na ordem em que as telas aparecem. As capturas mostram a versão 1.0 (dezembro de 2026) e foram feitas com um banco de demonstração: as amostras do artigo do MPB, importadas da pasta de cromatogramas do laboratório, e os óleos de referência do Biomarker Guide (Peters et al., 2005), que já vêm com o programa. Os nomes e valores das figuras são só de ilustração.
+Este manual apresenta o GeoForense aos usuários do laboratório, na ordem em que as telas do programa aparecem. As capturas de tela correspondem à versão 1.0 (dezembro de 2026) e foram obtidas com um banco de demonstração, formado pelas amostras do artigo do MPB, importadas da pasta de cromatogramas do laboratório, e pelos óleos de referência do Biomarker Guide (Peters et al., 2005), que acompanham o programa. Os nomes e os valores mostrados nas figuras têm finalidade apenas ilustrativa.
 \end_layout
 
 \begin_layout Section
@@ -121,7 +121,7 @@ Instalação
 \end_layout
 
 \begin_layout Standard
-Os instaladores da versão atual ficam na página de Releases do repositório do programa no GitHub do laboratório (ldsc), em "Assets": um instalador para Windows e dois pacotes para Linux. Baixe só o que corresponde ao seu computador; todos já trazem o Qt e o que o programa precisa para rodar, sem instalar mais nada à parte.
+Os instaladores da versão atual estão disponíveis na página de Releases do repositório do programa, no GitHub do laboratório (ldsc), na seção "Assets": um instalador para Windows e dois pacotes para Linux. Deve-se baixar apenas o arquivo correspondente ao sistema operacional do computador. Todos incluem o Qt e as demais dependências, de modo que nenhuma instalação adicional é necessária.
 \end_layout
 
 \begin_layout Subsection
@@ -129,7 +129,7 @@ Windows
 \end_layout
 
 \begin_layout Itemize
-Baixe o arquivo GeoForense-Setup-<versão>.exe e dê duplo clique. O Windows pode avisar que o editor é desconhecido (o instalador não é assinado digitalmente): escolha "Mais informações" e "Executar assim mesmo".
+No Windows, o arquivo GeoForense-Setup-<versão>.exe é executado com duplo clique. Como o instalador não possui assinatura digital, o sistema pode exibir um aviso de editor desconhecido; nesse caso, deve-se escolher "Mais informações" e, em seguida, "Executar assim mesmo".
 \end_layout
 
 \begin_layout Itemize
@@ -137,7 +137,7 @@ O assistente instala em "Arquivos de Programas\GeoForense", cria o atalho no men
 \end_layout
 
 \begin_layout Itemize
-Para remover, use "Desinstalar GeoForense" no menu Iniciar ou "Aplicativos instalados" do Windows. O banco de dados fica fora da pasta do programa e não é apagado.
+Para remover o programa, usa-se "Desinstalar GeoForense", no menu Iniciar, ou "Aplicativos instalados", do Windows. O banco de dados fica fora da pasta do programa e, por isso, não é apagado.
 \end_layout
 
 \begin_layout Subsection
@@ -157,15 +157,15 @@ Linux: AppImage (qualquer distribuição)
 \end_layout
 
 \begin_layout Itemize
-Baixe GeoForense-<versão>-x86_64.AppImage, torne-o executável (chmod +x GeoForense-*.AppImage, ou "Propriedades > Permitir execução" no gerenciador de arquivos) e dê duplo clique. Não instala nada: o arquivo é o programa e pode ficar em qualquer pasta.
+Para o AppImage, baixa-se o arquivo GeoForense-<versão>-x86_64.AppImage e concede-se a ele a permissão de execução (chmod +x GeoForense-*.AppImage, ou "Propriedades > Permitir execução", no gerenciador de arquivos). Em seguida, o arquivo é aberto com duplo clique. Não há instalação: o próprio arquivo é o programa e pode ser mantido em qualquer pasta.
 \end_layout
 
 \begin_layout Itemize
-Se o AppImage não abrir, instale a biblioteca FUSE (sudo apt install libfuse2) ou rode-o com a opção --appimage-extract-and-run.
+Caso o AppImage não abra, deve-se instalar a biblioteca FUSE (sudo apt install libfuse2) ou executá-lo com a opção --appimage-extract-and-run.
 \end_layout
 
 \begin_layout Standard
-Os pacotes são gerados automaticamente a cada versão e testados num Ubuntu limpo. Se a instalação falhar, anote a mensagem de erro e o sistema operacional e fale com o Laboratório de Geoquímica Forense do LENEP/UENF.
+Os pacotes são gerados automaticamente a cada versão e testados em um Ubuntu limpo. Se a instalação falhar, recomenda-se registrar a mensagem de erro e o sistema operacional e entrar em contato com o Laboratório de Geoquímica Forense do LENEP/UENF.
 \end_layout
 
 \begin_layout Section
@@ -173,7 +173,7 @@ Primeira execução e tela de boas-vindas
 \end_layout
 
 \begin_layout Standard
-Na primeira vez que o programa é aberto num computador, ele pergunta qual banco de dados usar.
+Na primeira execução em um computador, o programa pergunta qual banco de dados deve ser usado.
 \end_layout
 
 \begin_layout Standard
@@ -224,11 +224,11 @@ Escolha do banco de dados na primeira execução
 \end_layout
 
 \begin_layout Itemize
-O banco escolhido passa a abrir automaticamente nas próximas vezes; para trocar depois, use "Arquivo > Novo banco de dados" ou "Arquivo > Abrir banco de dados". "Não perguntar novamente" desliga esta pergunta.
+O banco escolhido passa a ser aberto automaticamente nas execuções seguintes. Para trocá-lo, usam-se "Arquivo > Novo banco de dados" ou "Arquivo > Abrir banco de dados". A opção "Não perguntar novamente" desativa essa pergunta.
 \end_layout
 
 \begin_layout Standard
-Em seguida aparece a tela de splash enquanto o banco carrega e, depois, a tela de boas-vindas, com um resumo de cada aba.
+Em seguida, uma tela de abertura (splash) é exibida durante o carregamento do banco, seguida da tela de boas-vindas, que resume cada aba.
 \end_layout
 
 \begin_layout Standard
@@ -702,7 +702,7 @@ Dashboard
 \end_layout
 
 \begin_layout Standard
-Primeiro modo da janela principal: um resumo do banco aberto. Ela se atualiza sozinha sempre que uma amostra é cadastrada, editada ou excluída em qualquer aba, e quando o banco é trocado ou mesclado. Quando não cabe na janela, a tela rola.
+O Dashboard é o primeiro modo da janela principal e apresenta um resumo do banco aberto. A tela é atualizada automaticamente sempre que uma amostra é cadastrada, editada ou excluída em qualquer aba, e também quando o banco é trocado ou mesclado. Quando o conteúdo excede a janela, a tela passa a rolar.
 \end_layout
 
 \begin_layout Standard
@@ -757,7 +757,7 @@ Biblioteca de Amostras
 \end_layout
 
 \begin_layout Standard
-Lista as amostras cadastradas numa tabela ordenável, com busca e filtros, e um painel de ficha ao lado. É também onde se cadastra, edita e exclui amostras.
+A Biblioteca lista as amostras cadastradas em uma tabela ordenável, com busca e filtros, e um painel de ficha ao lado. É também nessa tela que as amostras são cadastradas, editadas e excluídas.
 \end_layout
 
 \begin_layout Standard
@@ -796,7 +796,7 @@ Biblioteca de Amostras
 \end_layout
 
 \begin_layout Itemize
-Busca livre (nome, país, bacia ou formação) e filtros por tipo, status, operador e ano de análise. Abaixo da busca, "N de M amostras" mostra quantas passam pelos filtros.
+A busca livre considera nome, país, bacia e formação, e os filtros atuam sobre tipo, status, operador e ano de análise. Abaixo da busca, o indicador "N de M amostras" informa quantas amostras atendem aos filtros.
 \end_layout
 
 \begin_layout Itemize
@@ -883,7 +883,7 @@ Ficha da amostra, aba Ficha: os dados do óleo
 \end_layout
 
 \begin_layout Itemize
-A ficha da amostra tem quatro abas e "Salvar ficha" grava os dados. Na aba Ficha, só o nome é obrigatório; país, bacia e formação são texto livre.
+A ficha da amostra tem quatro abas, e o botão "Salvar ficha" grava os dados. Na aba Ficha, apenas o nome é obrigatório; país, bacia e formação são campos de texto livre.
 \end_layout
 
 \begin_layout Itemize
@@ -891,7 +891,7 @@ Tipo: Óleo cru, Derramado, Combustível, Rocha geradora, Desemulsificante ou Ou
 \end_layout
 
 \begin_layout Itemize
-Ano de descoberta, profundidade e grau API são opcionais e mostram "Não informado" quando vazios. Latitude e longitude 0,0000 significam "sem localização": a amostra não aparece no mapa.
+Ano de descoberta, profundidade e grau API são opcionais e exibem "Não informado" quando vazios. Latitude e longitude iguais a 0,0000 indicam ausência de localização e, nesse caso, a amostra não aparece no mapa.
 \end_layout
 
 \begin_layout Standard
@@ -995,7 +995,7 @@ Comparar amostras
 \end_layout
 
 \begin_layout Itemize
-Marque as amostras na lista ("Selecionar todos" e "Limpar seleção" ajudam) e clique em "Comparar".
+As amostras são marcadas na lista (os botões "Selecionar todos" e "Limpar seleção" auxiliam) e, em seguida, aciona-se o botão "Comparar".
 \end_layout
 
 \begin_layout Itemize
@@ -1007,7 +1007,7 @@ Com exatamente duas amostras marcadas, aparecem também a similaridade de cadast
 \end_layout
 
 \begin_layout Itemize
-Para comparar muitas amostras pelo perfil geoquímico, use a Análise Multivariada ou a busca de similaridade (menu Ferramentas).
+Para comparar muitas amostras pelo perfil geoquímico, recomenda-se a Análise Multivariada ou a busca de similaridade, disponível no menu Ferramentas.
 \end_layout
 
 \begin_layout Section
@@ -1015,7 +1015,7 @@ Estatísticas
 \end_layout
 
 \begin_layout Standard
-Estatísticas descritivas do conjunto de amostras, recalculadas sozinhas a cada mudança no banco.
+A tela apresenta as estatísticas descritivas do conjunto de amostras, que são recalculadas automaticamente a cada alteração no banco.
 \end_layout
 
 \begin_layout Standard
@@ -1066,7 +1066,7 @@ Classificação
 \end_layout
 
 \begin_layout Standard
-Classificação manual de cada amostra. O programa sugere uma categoria pelo grau API, mas a decisão é sempre do usuário.
+A tela permite a classificação manual de cada amostra. O programa sugere uma categoria a partir do grau API, mas a decisão final é sempre do usuário.
 \end_layout
 
 \begin_layout Standard
@@ -1105,7 +1105,7 @@ Classificação
 \end_layout
 
 \begin_layout Itemize
-Escolha a amostra no combo "Amostra" (digite parte do nome para buscar) ou passe de uma para outra com os botões de seta, anterior e próxima; o painel "Dados da amostra" mostra as propriedades e a classificação atual.
+A amostra é escolhida no campo "Amostra", digitando-se parte do nome para buscá-la, ou navega-se entre elas com os botões de seta (anterior e próxima). O painel "Dados da amostra" exibe as propriedades e a classificação atual.
 \end_layout
 
 \begin_layout Itemize
@@ -1180,7 +1180,7 @@ Perfil Geoquímico e Correlação
 \end_layout
 
 \begin_layout Standard
-Mostra e edita o perfil geoquímico de uma amostra (compostos dos cromatogramas de FID e GC-MS e razões diagnósticas) e a correlaciona com as demais amostras do banco.
+A tela exibe e permite editar o perfil geoquímico de uma amostra, formado pelos compostos dos cromatogramas de FID e GC-MS e pelas razões diagnósticas, e também a correlaciona com as demais amostras do banco.
 \end_layout
 
 \begin_layout Standard
@@ -1294,7 +1294,7 @@ Correlacionar com outras amostras
 \end_layout
 
 \begin_layout Itemize
-Escolha a base do cálculo ("Razões" ou "Áreas brutas") e selecione um ou mais biomarcadores na lista.
+Define-se a base do cálculo ("Razões" ou "Áreas brutas") e selecionam-se um ou mais biomarcadores na lista.
 \end_layout
 
 \begin_layout Itemize
@@ -1302,7 +1302,7 @@ Escolha a base do cálculo ("Razões" ou "Áreas brutas") e selecione um ou mais
 \end_layout
 
 \begin_layout Itemize
-As candidatas vêm ordenadas pelo desvio padrão relativo médio, da mais parecida para a menos parecida; "Biomarcadores Excluídos" indica os que faltavam em cada candidata.
+As candidatas são ordenadas pelo desvio padrão relativo médio, da mais parecida para a menos parecida, e a coluna "Biomarcadores Excluídos" indica os que não estavam disponíveis em cada candidata.
 \end_layout
 
 \begin_layout Itemize
@@ -1314,7 +1314,7 @@ Mapa
 \end_layout
 
 \begin_layout Standard
-Mostra onde foram coletadas as amostras que têm latitude e longitude. O mapa offline é desenhado pelo próprio programa e funciona sem internet.
+A tela mostra o local de coleta das amostras que possuem latitude e longitude. O mapa offline é desenhado pelo próprio programa e, por isso, funciona sem conexão com a internet.
 \end_layout
 
 \begin_layout Standard
@@ -1361,7 +1361,7 @@ Amostras sem localização (latitude e longitude 0,0000) não aparecem.
 \end_layout
 
 \begin_layout Itemize
-Se o programa tiver sido compilado com o mapa online (QtWebEngine), aparece também um botão para alternar entre o mapa offline e o online. O programa escolhe sozinho conforme a conexão.
+Nas versões compiladas com o mapa online (QtWebEngine), um botão adicional permite alternar entre o mapa offline e o online. O programa escolhe o modo automaticamente, conforme a conexão disponível.
 \end_layout
 
 \begin_layout Section
@@ -1477,19 +1477,19 @@ Biblioteca com operador, ano da análise e técnicas de cada amostra
 \end_layout
 
 \begin_layout Itemize
-A amostra é reconhecida pelo nome gravado no equipamento; brancos e varreduras completas (full scan) são ignorados.
+Cada amostra é reconhecida pelo nome gravado no equipamento, e os brancos e as varreduras completas (full scan) são ignorados.
 \end_layout
 
 \begin_layout Itemize
-Quando há várias injeções da mesma amostra, a melhor é escolhida pela regra do artigo (mais recente e, no FID, com menor deriva de linha de base); as outras ficam registradas na ficha da amostra.
+Quando há várias injeções da mesma amostra, a melhor é escolhida pela regra do artigo (a mais recente e, no FID, a de menor deriva da linha de base), e as demais permanecem registradas na ficha da amostra.
 \end_layout
 
 \begin_layout Itemize
-Reimportar a mesma pasta atualiza o que já existe, sem duplicar. Atenção: uma área corrigida à mão no Perfil Geoquímico é substituída pela integração automática ao reimportar.
+A reimportação da mesma pasta atualiza os dados existentes, sem duplicá-los. Cabe observar que uma área corrigida manualmente no Perfil Geoquímico é substituída pela integração automática quando a pasta é reimportada.
 \end_layout
 
 \begin_layout Itemize
-O ano da análise vem do nome do arquivo (…26.D = 2026), porque o relógio dos equipamentos está atrasado.
+O ano da análise é obtido do nome do arquivo (…26.D corresponde a 2026), porque o relógio dos equipamentos está desatualizado.
 \end_layout
 
 \begin_layout Itemize
@@ -1505,7 +1505,7 @@ No GC-FID, o pristano (Pr) e o fitano (Ph) são o pico mais saliente da janela d
 \end_layout
 
 \begin_layout Itemize
-Se a coluna foi trocada ou está em deriva, o programa casa a série de n-alcanos com a referência e corrige os tempos de retenção, com um aviso de integração ("Realinhado", no Dashboard), a menos que o padrão interno já concorde.
+Quando a coluna foi trocada ou apresenta deriva, o programa associa a série de n-alcanos à referência e corrige os tempos de retenção, registrando um aviso de integração ("Realinhado", no Dashboard), exceto se o padrão interno já estiver de acordo.
 \end_layout
 
 \begin_layout Itemize
