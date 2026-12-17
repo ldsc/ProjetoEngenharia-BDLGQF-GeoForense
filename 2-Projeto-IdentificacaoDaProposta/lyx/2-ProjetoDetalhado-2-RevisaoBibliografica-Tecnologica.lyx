@@ -175,12 +175,19 @@ name "sec:Justificativas"
 \end_layout
 
 \begin_layout Itemize
-Colocar as justificativas para o desenvolvimento da solução de engenharia
- (produto, processo, softwares ou sistema a ser desenvolvido).
+O laboratório tem dados de amostras e de cromatogramas espalhados em planilhas e pastas, e comparar um derrame novo com os óleos já analisados é um trabalho manual e demorado.
 \end_layout
 
 \begin_layout Itemize
-Apresentar usos e aplicações em engenharia.
+Em geoquímica forense a correlação depende de biomarcadores, e o banco precisa guardar, para cada amostra, o perfil completo e as razões calculadas, com a mesma fórmula para todas.
+\end_layout
+
+\begin_layout Itemize
+Pesquisadores de outras instituições usam as amostras do laboratório, e um arquivo único de banco de dados facilita a troca.
+\end_layout
+
+\begin_layout Itemize
+O desenvolvimento do software cumpre a disciplina e treina as etapas de um projeto de engenharia: proposta, modelagem, construção, teste e entrega.
 \end_layout
 
 \begin_layout Section
@@ -195,18 +202,27 @@ name "sec:Resultados-Esperados"
 \end_layout
 
 \begin_layout Itemize
-Um simulador de engenharia com interface amigável, com manuais técnico cientític
-os, aplicado á 
-\begin_inset Note Note
-status open
-
-\begin_layout Plain Layout
-ex: solução da transferência de calor e massa em meios porosos
+Um programa para Windows e Linux, com interface gráfica, instalador e manuais do usuário e do desenvolvedor.
 \end_layout
+
+\begin_layout Itemize
+Um banco SQLite portátil com o cadastro das amostras, o perfil geoquímico de cada uma e uma biblioteca de óleos de referência (118 óleos do guia de Peters et al. 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Peters2005"
+literal "true"
 
 \end_inset
 
-.
+).
+\end_layout
+
+\begin_layout Itemize
+Comparação, estatística, classificação, correlação e relatórios, com testes automáticos que rodam a cada envio ao repositório.
+\end_layout
+
+\begin_layout Itemize
+Documentação de engenharia: modelos UML, código comentado e manuais.
 \end_layout
 
 \begin_layout Section
@@ -220,21 +236,45 @@ name "sec:Metodologia"
 
 \end_layout
 
-\begin_layout Itemize
-Descrever a metodologia da solução do problema teórico/conceitual..
- ou seja, metodologia para solução do problema de engenharia...
-\end_layout
-
-\begin_layout Itemize
-A Figura 
+\begin_layout Standard
+O desenvolvimento segue as etapas da disciplina (Figuras 
 \begin_inset CommandInset ref
 LatexCommand ref
-reference "fig: Metodologia utilizada no desenvolvimento do sistema"
+reference "fig:Metodologia1"
 
 \end_inset
 
- apresenta a metodologia a ser utilizada no desenvolvimento do sistema.
+ e 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "fig:Metodologia2"
+
+\end_inset
+
+) e o paradigma da orientação a objetos, com UML para a modelagem 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "prog-UML-blaha,prog-UML-Rumbaugh"
+literal "true"
+
+\end_inset
+
+ e C++ para a implementação 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "adb-prog-livroCpp"
+literal "true"
+
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\align center
 \begin_inset Float figure
+placement H
+alignment document
 wide false
 sideways false
 status open
@@ -242,10 +282,8 @@ status open
 \begin_layout Plain Layout
 \align center
 \begin_inset Graphics
-	filename ../../imagens/ProjetoEngenharia-Etapas-Geral-wide.png
-	lyxscale 50
-	width 100text%
-	height 80theight%
+	filename ../../imagens/ProjetoEngenharia-Etapas-Geral-portrait-1.png
+	width 8cm
 	keepAspectRatio
 
 \end_inset
@@ -257,10 +295,10 @@ status open
 \begin_inset Caption Standard
 
 \begin_layout Plain Layout
-Metodologia utilizada no desenvolvimento do sistema
+Metodologia do desenvolvimento, parte 1: desafio, pré-projeto e projeto.
 \begin_inset CommandInset label
 LatexCommand label
-name "fig: Metodologia utilizada no desenvolvimento do sistema"
+name "fig:Metodologia1"
 
 \end_inset
 
@@ -275,13 +313,100 @@ name "fig: Metodologia utilizada no desenvolvimento do sistema"
 \end_inset
 
 
+\end_layout
+
+\begin_layout Standard
+\align center
+\begin_inset Float figure
+placement H
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Graphics
+	filename ../../imagens/ProjetoEngenharia-Etapas-Geral-portrait-2.png
+	width 8cm
+	keepAspectRatio
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Metodologia do desenvolvimento, parte 2: análise, implementação e entrega.
+\begin_inset CommandInset label
+LatexCommand label
+name "fig:Metodologia2"
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+A arquitetura tem cinco camadas de pacotes. O pacote Óleo contém a entidade 
+\begin_inset Flex Code
+status collapsed
+
+\begin_layout Plain Layout
+Oil
+\end_layout
+
+\end_inset
+
+ e os serviços de cadastro e de perfil geoquímico. O pacote Persistência contém o gerente de conexão e os repositórios que falam com o SQLite. O pacote Análise contém os serviços de comparação, estatística, classificação, correlação e busca de origem. O pacote Relatório gera as exportações. A interface, em Qt Widgets, depende dos serviços e não acessa o banco.
+\end_layout
+
+\begin_layout Standard
+A construção é incremental. Cada fase entrega algo que compila e passa nos testes antes de a seguinte começar. A primeira fatia vertical (janela, serviço, repositório e banco) foi feita cedo, para provar que a arquitetura fecha o ciclo. O banco guarda o número de versão do esquema, e cada mudança de estrutura ganha uma migração que preserva os dados existentes.
+\end_layout
+
+\begin_layout Standard
+A verificação é automática. O projeto tem 15 executáveis de teste (Qt Test), rodados pelo 
+\begin_inset Flex Code
+status collapsed
+
+\begin_layout Plain Layout
+ctest
+\end_layout
+
+\end_inset
+
+. O GitHub Actions compila o programa em Linux e em Windows a cada envio, roda os testes e gera os instaladores. O pacote 
+\begin_inset Flex Code
+status collapsed
+
+\begin_layout Plain Layout
+.deb
+\end_layout
+
+\end_inset
+
+ é instalado num Ubuntu limpo para conferir que o programa abre.
 \end_layout
 
 \begin_layout Section
 Mecanismos de Acompanhamento da Execução
 \begin_inset CommandInset label
 LatexCommand label
-name "sec:Mecanismos-de-Acompanhamento"
+name "sec:Acompanhamento"
 
 \end_inset
 
@@ -289,20 +414,59 @@ name "sec:Mecanismos-de-Acompanhamento"
 \end_layout
 
 \begin_layout Itemize
-Para o acompanhamento da execução do projeto iremos usar a metodologia SCRUM
- com as atividades do projeto hospedadas no site 
-\emph on
-github/projects 
-\emph default
-(ou equivalente como o trello).
+Histórico de commits no Git, com uma tag ao fim de cada etapa (
+\begin_inset Flex Code
+status collapsed
+
+\begin_layout Plain Layout
+PreProjeto-final
+\end_layout
+
+\end_inset
+
+, 
+\begin_inset Flex Code
+status collapsed
+
+\begin_layout Plain Layout
+Projeto-final
+\end_layout
+
+\end_inset
+
+, 
+\begin_inset Flex Code
+status collapsed
+
+\begin_layout Plain Layout
+v1.0-final
+\end_layout
+
+\end_inset
+
+).
 \end_layout
 
 \begin_layout Itemize
-Reuniões mensais com os clientes.
+Integração contínua no GitHub Actions: compilação, testes e instaladores.
 \end_layout
 
 \begin_layout Itemize
-Relatórios no final do semestre, com apresentação oral.
+Roteiro de construção por fases, atualizado conforme o trabalho avança.
+\end_layout
+
+\begin_layout Itemize
+Registro das versões em um arquivo 
+\begin_inset Flex Code
+status collapsed
+
+\begin_layout Plain Layout
+CHANGELOG
+\end_layout
+
+\end_inset
+
+.
 \end_layout
 
 \begin_layout Section
@@ -316,73 +480,48 @@ name "sec:Informações-Adicionais-Específicas"
 
 \end_layout
 
-\begin_layout Itemize
-Coloque aqui informações adicionais, importantes, relevantes e que não se
- encaixaram nos demais tópicos deste documento.
-\end_layout
-
 \begin_layout Standard
-Entre as referências utilizadas podemos citar:
-\end_layout
-
-\begin_layout Itemize
-UML: 
+Referências usadas na disciplina. UML: 
 \begin_inset CommandInset citation
 LatexCommand cite
 key "prog-UML-blaha,prog-UML-Rumbaugh"
-literal "false"
+literal "true"
 
 \end_inset
 
-.
-\end_layout
-
-\begin_layout Itemize
-Projetos: 
+. Projetos: 
 \begin_inset CommandInset citation
 LatexCommand cite
 key "projetos-introducao,projetos-pmi,projetos-projetoeletrico1,projetos-Woiler"
-literal "false"
+literal "true"
 
 \end_inset
 
-.
-\end_layout
-
-\begin_layout Itemize
-Gestão de Projetos: 
+. Gestão de projetos: 
 \begin_inset CommandInset citation
 LatexCommand cite
 key "projetos-Abrantes,projetos-gestao,projetos-Heldman,projetos-Menezes,projetos-Pahl,projetos-Valeriano,projetos-Rosa"
-literal "false"
+literal "true"
 
 \end_inset
 
-
-\end_layout
-
-\begin_layout Itemize
-Produtos: 
+. C++: 
 \begin_inset CommandInset citation
 LatexCommand cite
-key "projetos-Abrantes"
-literal "false"
+key "adb-prog-livroCpp"
+literal "true"
+
+\end_inset
+
+. Geoquímica de biomarcadores: 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Peters2005"
+literal "true"
 
 \end_inset
 
 .
-\end_layout
-
-\begin_layout Itemize
-C++: 
-\begin_inset CommandInset citation
-LatexCommand cite
-key "adb-prog-livroCpp"
-literal "false"
-
-\end_inset
-
-
 \end_layout
 
 \end_body
