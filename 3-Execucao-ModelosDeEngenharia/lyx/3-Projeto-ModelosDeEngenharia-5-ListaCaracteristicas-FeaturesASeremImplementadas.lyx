@@ -106,14 +106,10 @@
 \begin_body
 
 \begin_layout Chapter
-Lista das Características/
-\emph on
-Features
-\emph default
-
+Lista das Características
 \begin_inset CommandInset label
 LatexCommand label
-name "chap:Lista-das-Características"
+name "cha:Lista-Caracteristicas"
 
 \end_inset
 
@@ -121,20 +117,39 @@ name "chap:Lista-das-Características"
 \end_layout
 
 \begin_layout Standard
-Neste capítulo lista-se as características do sistema a ser desenvolvido
- (seção 
-\begin_inset CommandInset ref
-LatexCommand ref
-reference "sec:Lista-de-características"
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+lhead{
+\backslash
+thechapter
+\backslash
+space - Lista das Características}
+\end_layout
 
 \end_inset
 
-).
- 
+
+\end_layout
+
+\begin_layout Standard
+Os modelos deste documento seguem a notação UML 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "prog-UML-blaha,prog-UML-Rumbaugh"
+literal "true"
+
+\end_inset
+
+. Esta lista reúne as características do sistema que saíram da concepção e da análise. Cada característica aponta o pacote onde ela é implementada.
 \end_layout
 
 \begin_layout Section
-Lista de características <<features>>
+Lista de características
 \begin_inset CommandInset label
 LatexCommand label
 name "sec:Lista-de-características"
@@ -145,98 +160,532 @@ name "sec:Lista-de-características"
 \end_layout
 
 \begin_layout Standard
-No final do ciclo de concepção e análise chegamos a uma lista de características
- <<
-\emph on
-features
-\emph default
->> que teremos de implementar.
-\end_layout
-
-\begin_layout Standard
-Após a análises desenvolvidas e considerando o requisito de que este material
- deve ter um formato didático, chegamos a seguinte lista:
-\begin_inset Note Note
-status open
+\align center
+\begin_inset Tabular
+<lyxtabular version="3" rows="16" columns="3">
+<features tabularvalignment="middle" tabularwidth="0pt">
+<column alignment="left" valignment="top" width="1cm">
+<column alignment="left" valignment="top" width="11cm">
+<column alignment="left" valignment="top" width="3cm">
+<row>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
 
 \begin_layout Plain Layout
-nota importante, o número de versões irá depender do tamanho do ciclo, ou
- seja, número de dias de cada ciclo e capacidade da equipe.
+\series bold
+Nº
+\series default
 \end_layout
 
 \end_inset
 
-
-\end_layout
-
-\begin_layout Itemize
-v0.1
-\end_layout
-
-\begin_deeper
-\begin_layout Itemize
-Ex: O sistema deve plotar gráficos de pressão x temperatura
-\end_layout
-
-\begin_layout Itemize
-Ex: O sistema deve permitir abrir arquivos num formato especificado.
-\end_layout
-
-\begin_layout Itemize
-Ex: nome de classe a ser implementada e testada
-\end_layout
-
-\end_deeper
-\begin_layout Itemize
-v0.3
-\end_layout
-
-\begin_deeper
-\begin_layout Itemize
-Lista de classes a serem implementadas
-\end_layout
-
-\begin_layout Itemize
-Testes
-\end_layout
-
-\end_deeper
-\begin_layout Itemize
-v0.7
-\end_layout
-
-\begin_deeper
-\begin_layout Itemize
-Lista de classes a serem implementadas
-\end_layout
-
-\begin_layout Itemize
-Testes
-\end_layout
-
-\end_deeper
-\begin_layout Standard
-\begin_inset Note Note
-status open
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
 
 \begin_layout Plain Layout
-1.
- Uma feature deve, sempre que possível, poder ser implementada dentro de
- um ciclo.
- Se o ciclo é definido como sendo mensal, a feature deve poder ser concluída
- em um mês.
+\series bold
+Característica
+\series default
 \end_layout
 
-\begin_layout Plain Layout
-2.
- Tente associar as features a componentes a serem implementados.
- Por exemplo, uma feature pode ser uma classe.
-\end_layout
+\end_inset
+
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
 
 \begin_layout Plain Layout
-3.
- 
+\series bold
+Pacote
+\series default
 \end_layout
+
+\end_inset
+
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+1
+\end_layout
+
+\end_inset
+
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Cadastrar, editar e excluir amostras de óleo, com propriedades geológicas e físico-químicas
+\end_layout
+
+\end_inset
+
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Óleo, Persistência
+\end_layout
+
+\end_inset
+
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+2
+\end_layout
+
+\end_inset
+
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Consultar amostras com filtros e ordenação
+\end_layout
+
+\end_inset
+
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Óleo, Interface
+\end_layout
+
+\end_inset
+
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+3
+\end_layout
+
+\end_inset
+
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Comparar duas ou mais amostras
+\end_layout
+
+\end_inset
+
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Análise
+\end_layout
+
+\end_inset
+
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+4
+\end_layout
+
+\end_inset
+
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Calcular estatísticas do conjunto de amostras
+\end_layout
+
+\end_inset
+
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Análise
+\end_layout
+
+\end_inset
+
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+5
+\end_layout
+
+\end_inset
+
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Classificar amostras por critérios do usuário e sugerir o tipo de cada uma
+\end_layout
+
+\end_inset
+
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Análise
+\end_layout
+
+\end_inset
+
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+6
+\end_layout
+
+\end_inset
+
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Registrar o perfil geoquímico: compostos e biomarcadores de GC-FID e GC-MS
+\end_layout
+
+\end_inset
+
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Óleo, Persistência
+\end_layout
+
+\end_inset
+
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+7
+\end_layout
+
+\end_inset
+
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Calcular razões diagnósticas por fórmulas editáveis
+\end_layout
+
+\end_inset
+
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Óleo
+\end_layout
+
+\end_inset
+
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+8
+\end_layout
+
+\end_inset
+
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Correlacionar uma amostra com o banco pelo desvio padrão relativo dos biomarcadores
+\end_layout
+
+\end_inset
+
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Análise
+\end_layout
+
+\end_inset
+
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+9
+\end_layout
+
+\end_inset
+
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Buscar a provável origem de uma amostra
+\end_layout
+
+\end_inset
+
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Análise
+\end_layout
+
+\end_inset
+
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+10
+\end_layout
+
+\end_inset
+
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Importar em lote as pastas de resultados do equipamento
+\end_layout
+
+\end_inset
+
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Óleo, Interface
+\end_layout
+
+\end_inset
+
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+11
+\end_layout
+
+\end_inset
+
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Gerar relatórios em CSV, JSON, texto e PDF
+\end_layout
+
+\end_inset
+
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Relatório
+\end_layout
+
+\end_inset
+
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+12
+\end_layout
+
+\end_inset
+
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Exportar, importar e mesclar bancos, com cópia de segurança automática
+\end_layout
+
+\end_inset
+
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Persistência
+\end_layout
+
+\end_inset
+
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+13
+\end_layout
+
+\end_inset
+
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Mostrar a origem das amostras num mapa, com funcionamento offline
+\end_layout
+
+\end_inset
+
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Interface
+\end_layout
+
+\end_inset
+
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+14
+\end_layout
+
+\end_inset
+
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Visualizar cromatogramas, radar, PCA e dendrograma
+\end_layout
+
+\end_inset
+
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Interface, Análise
+\end_layout
+
+\end_inset
+
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+15
+\end_layout
+
+\end_inset
+
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Oferecer a interface em português, inglês e espanhol
+\end_layout
+
+\end_inset
+
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Interface
+\end_layout
+
+\end_inset
+
+</cell>
+</row>
+</lyxtabular>
 
 \end_inset
 

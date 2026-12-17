@@ -119,7 +119,14 @@
 \begin_body
 
 \begin_layout Chapter
-Título do Apêndice
+Glossário
+\begin_inset CommandInset label
+LatexCommand label
+name "cha:Apendice-B"
+
+\end_inset
+
+
 \end_layout
 
 \begin_layout Standard
@@ -130,65 +137,236 @@ status open
 
 
 \backslash
-lhead{Apêndice 
+lhead{
 \backslash
-thechapter: Titulo do Apêndice}
+thechapter
 \backslash
-rhead{
-\backslash
-thepage}
+space - Apêndice B: Glossário}
 \end_layout
 
 \end_inset
 
-Descreve-se neste apêndice ...
-\end_layout
 
-\begin_layout Itemize
-Os anexos ou apêndices contém material auxiliar.
- Por exemplo, tabelas, gráficos, resultados de experimentos, algoritmos,
- códigos e simulações.
-\end_layout
-
-\begin_layout Itemize
-Um apêndice pode incluir assuntos mais gerais (geral demais para estar no
- núcleo do trabalho) ou mais específicos (detalhado demais para estar no
- núcleo do trabalho).
-\end_layout
-
-\begin_layout Itemize
-Pode conter um artigo de auxílio fundamental ao trabalho.
- 
-\end_layout
-
-\begin_layout Itemize
-Pode conter artigos publicados.
-\end_layout
-
-\begin_layout Itemize
-[tudo aquilo que for importante para a tese mas não essencial, deve ser
- colocado em apêndices]
-\end_layout
-
-\begin_layout Itemize
-[como exemplo, revisão de metodologias, técnicas, modelos matemáticos, ítens
- desenvolvidos por terceiros]
-\end_layout
-
-\begin_layout Itemize
-[algoritmos e programas devem ser colocados no apêndice]
-\end_layout
-
-\begin_layout Itemize
-[imagens detalhadas de programas desenvolvidos devem ser colocados no apêndice]
-\end_layout
-
-\begin_layout Section
-Sub-Titulo do Apêndice
 \end_layout
 
 \begin_layout Standard
-.....conteúdo..
+Termos de geoquímica usados nos capítulos anteriores.
+\end_layout
+
+\begin_layout Standard
+\align center
+\begin_inset Tabular
+<lyxtabular version="3" rows="9" columns="2">
+<features tabularvalignment="middle" tabularwidth="0pt">
+<column alignment="left" valignment="top" width="4cm">
+<column alignment="left" valignment="top" width="11cm">
+<row>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\series bold
+Termo
+\series default
+\end_layout
+
+\end_inset
+
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\series bold
+Significado
+\series default
+\end_layout
+
+\end_inset
+
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+GC-FID
+\end_layout
+
+\end_inset
+
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Cromatografia gasosa com detector de ionização de chama. Dá o perfil do óleo total, com a série de n-alcanos, pristano e fitano.
+\end_layout
+
+\end_inset
+
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+GC-MS
+\end_layout
+
+\end_inset
+
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Cromatografia gasosa acoplada à espectrometria de massas. Identifica biomarcadores, como terpanos (m/z 191) e esteranos (m/z 217).
+\end_layout
+
+\end_inset
+
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Biomarcador
+\end_layout
+
+\end_inset
+
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Composto orgânico do óleo que conserva a estrutura da molécula biológica de origem e resiste à degradação. Serve de assinatura da origem.
+\end_layout
+
+\end_inset
+
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Razão diagnóstica
+\end_layout
+
+\end_inset
+
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Quociente entre as abundâncias de dois compostos, usado para comparar óleos independentemente da quantidade de amostra.
+\end_layout
+
+\end_inset
+
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Correlação óleo-óleo
+\end_layout
+
+\end_inset
+
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Comparação do perfil de biomarcadores de um óleo com o de outros, para dizer se têm a mesma origem.
+\end_layout
+
+\end_inset
+
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Intemperismo
+\end_layout
+
+\end_inset
+
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Alteração do óleo no ambiente (evaporação, biodegradação), que muda os compostos leves mas preserva os biomarcadores.
+\end_layout
+
+\end_inset
+
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Grau API
+\end_layout
+
+\end_inset
+
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Medida de densidade do petróleo definida pelo American Petroleum Institute.
+\end_layout
+
+\end_inset
+
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Perfil geoquímico
+\end_layout
+
+\end_inset
+
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+No programa, o conjunto de compostos, áreas e razões de uma amostra.
+\end_layout
+
+\end_inset
+
+</cell>
+</row>
+</lyxtabular>
+
+\end_inset
+
+
 \end_layout
 
 \end_body

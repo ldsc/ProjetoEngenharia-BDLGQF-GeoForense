@@ -111,7 +111,14 @@
 \begin_body
 
 \begin_layout Chapter
-Título do Apêndice
+Fontes dos diagramas
+\begin_inset CommandInset label
+LatexCommand label
+name "cha:Apendice-A"
+
+\end_inset
+
+
 \end_layout
 
 \begin_layout Standard
@@ -122,65 +129,250 @@ status open
 
 
 \backslash
-lhead{Apêndice 
+lhead{
 \backslash
-thechapter: Titulo do Apêndice}
+thechapter
 \backslash
-rhead{
-\backslash
-thepage}
+space - Apêndice A: Fontes dos diagramas}
 \end_layout
 
 \end_inset
 
-Descreve-se neste apêndice ...
-\end_layout
 
-\begin_layout Itemize
-Os anexos ou apêndices contém material auxiliar.
- Por exemplo, tabelas, gráficos, resultados de experimentos, algoritmos,
- códigos e simulações.
-\end_layout
-
-\begin_layout Itemize
-Um apêndice pode incluir assuntos mais gerais (geral demais para estar no
- núcleo do trabalho) ou mais específicos (detalhado demais para estar no
- núcleo do trabalho).
-\end_layout
-
-\begin_layout Itemize
-Pode conter um artigo de auxílio fundamental ao trabalho.
- 
-\end_layout
-
-\begin_layout Itemize
-Pode conter artigos publicados.
-\end_layout
-
-\begin_layout Itemize
-[tudo aquilo que for importante para a tese mas não essencial, deve ser
- colocado em apêndices]
-\end_layout
-
-\begin_layout Itemize
-[como exemplo, revisão de metodologias, técnicas, modelos matemáticos, ítens
- desenvolvidos por terceiros]
-\end_layout
-
-\begin_layout Itemize
-[algoritmos e programas devem ser colocados no apêndice]
-\end_layout
-
-\begin_layout Itemize
-[imagens detalhadas de programas desenvolvidos devem ser colocados no apêndice]
-\end_layout
-
-\begin_layout Section
-Sub-Titulo do Apêndice
 \end_layout
 
 \begin_layout Standard
-.....conteúdo..
+Os diagramas deste documento foram escritos em PlantUML e ficam versionados na pasta 
+\begin_inset Flex Code
+status collapsed
+
+\begin_layout Plain Layout
+uml
+\end_layout
+
+\end_inset
+
+ do repositório. A tabela lista os arquivos.
+\end_layout
+
+\begin_layout Standard
+\align center
+\begin_inset Tabular
+<lyxtabular version="3" rows="9" columns="2">
+<features tabularvalignment="middle" tabularwidth="0pt">
+<column alignment="left" valignment="top" width="8cm">
+<column alignment="left" valignment="top" width="7cm">
+<row>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\series bold
+Arquivo
+\series default
+\end_layout
+
+\end_inset
+
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\series bold
+Diagrama
+\series default
+\end_layout
+
+\end_inset
+
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+uc_geral.puml
+\end_layout
+
+\end_inset
+
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Casos de uso, visão geral
+\end_layout
+
+\end_inset
+
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+uc_cadastrar.puml, uc_comparar.puml, uc_classificar.puml, uc_exportar_importar.puml
+\end_layout
+
+\end_inset
+
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Casos de uso específicos
+\end_layout
+
+\end_inset
+
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+pacotes.puml
+\end_layout
+
+\end_inset
+
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Pacotes
+\end_layout
+
+\end_inset
+
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+classes.puml, poo.puml
+\end_layout
+
+\end_inset
+
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Classes (análise e projeto orientado a objeto)
+\end_layout
+
+\end_inset
+
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+sequencia.puml, colaboracao.puml
+\end_layout
+
+\end_inset
+
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Sequência e colaboração (perfil geoquímico)
+\end_layout
+
+\end_inset
+
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+estados.puml
+\end_layout
+
+\end_inset
+
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Estados da amostra
+\end_layout
+
+\end_inset
+
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+atividades.puml
+\end_layout
+
+\end_inset
+
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Atividades (perfil geoquímico)
+\end_layout
+
+\end_inset
+
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+componentes.puml, execucao.puml
+\end_layout
+
+\end_inset
+
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Componentes e execução
+\end_layout
+
+\end_inset
+
+</cell>
+</row>
+</lyxtabular>
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+As imagens em PNG usadas nos capítulos são geradas a partir desses arquivos.
 \end_layout
 
 \end_body
