@@ -40,10 +40,8 @@ Primeira versão completa, com instaladores para Windows e Linux.
 
 | Tag | Etapa | Conteúdo |
 |---|---|---|
-| `PreProjeto-final` | 1-PreProjeto | `PreProjeto.md` |
-| `Projeto-final` | 2-Projeto | `Projeto.md` |
+| `Proposta-final` | 0-PropostaDeDesafio | Desafio tecnológico em LyX e PDF |
+| `PreProjeto-final` | 1-PreProjeto | Pré-projeto em LyX e PDF |
+| `Projeto-final` | 2-Projeto | Projeto em LyX e PDF |
+| `ModelosEngenharia-final` | 3-Execucao-ModelosDeEngenharia | Modelos UML em LyX e PDF, com os fontes PlantUML |
 | `v1.0-final` | 4-Execucao (versão 1.0) | código, testes, UML, manuais, instaladores e CI |
-
-As etapas 0 (proposta do desafio) e 3 (modelos de engenharia) ainda não têm
-tag: a primeira depende do documento da proposta e a segunda tem os diagramas
-em `4-Execucao-Detalhamento-Construcao-Versao-1/uml/`.

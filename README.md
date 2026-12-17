@@ -19,7 +19,7 @@ repositório e no código-fonte, por continuidade.
 
 # Data:
 
-- 2027/1
+- 2026/12
 
 # Autor de Contato:
 
@@ -28,8 +28,6 @@ repositório e no código-fonte, por continuidade.
 # Lista dos Autores:
 
 - Igor Benjamin de Souza
-- Damaris Machado de Araujo
-- Leticia Gomes Campo Claro
 
 # Orientação:
 
@@ -80,6 +78,13 @@ repositório e no código-fonte, por continuidade.
 
 - GNU GPL v3 — veja o arquivo LICENSE. O programa usa o Qt Charts (GPL v3);
   as licenças dos componentes de terceiros estão em licenses/AVISOS-DE-TERCEIROS.md.
+
+# Uso e Contato:
+
+- O GeoForense é desenvolvido para o Laboratório de Geoquímica Forense do
+  LENEP/UENF. Para usar o programa fora do laboratório, ou para propor
+  colaboração, entre em contato com o autor (igorsouza@lenep.uenf.br) ou com a
+  coordenação do laboratório antes de redistribuir ou adaptar o código.
 
 # Links:
 
