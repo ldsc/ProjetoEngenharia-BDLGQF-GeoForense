@@ -46,6 +46,7 @@ Nosso: `ManualDoUsuario/ManualDoUsuario-GeoForense.lyx` (um arquivo só, com PDF
 | 2 Projeto | `2-Projeto-…/lyx/` | LyX e PDF prontos |
 | 3 Modelos de engenharia | `3-Execucao-ModelosDeEngenharia/lyx/` e `uml/` | LyX e PDF prontos, com os fontes PlantUML |
 | 4 Execução | `4-…/src`, `test`, `doc` | Uma versão (1.0), sem a divisão `src/v0.1…` |
+| Apresentação | `4-…/doc/Apresentacao/` | Slides da defesa e vídeo demonstrativo |
 | Tags e CHANGELOG | `CHANGELOG.md` | uma tag por etapa |
 
 O texto dos capítulos de modelagem da etapa 3 é o mesmo dos capítulos 2 a 5 do
